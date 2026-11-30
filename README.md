@@ -106,10 +106,7 @@ cp <SDK>/debian/binary/usr/lib/aarch64-linux-gnu/librockchip_mpp.so* mpp_lib/
 ```bash
 cd live555
 ./genMakefiles linux
-make -j4 CROSS_COMPILE=aarch64-rockchip-linux-gnu- \
-     CC=aarch64-rockchip-linux-gnu-gcc \
-     CXX=aarch64-rockchip-linux-gnu-g++ \
-     AR=aarch64-rockchip-linux-gnu-ar
+make -j4
 ```
 
 具体坑见 [docs/build.md](docs/build.md)。

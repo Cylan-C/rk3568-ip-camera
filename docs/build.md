@@ -32,11 +32,7 @@ which aarch64-rockchip-linux-gnu-gcc
 ```bash
 cd live555
 ./genMakefiles linux
-make -j4 \
-  CROSS_COMPILE=aarch64-rockchip-linux-gnu- \
-  CC=aarch64-rockchip-linux-gnu-gcc \
-  CXX=aarch64-rockchip-linux-gnu-g++ \
-  AR=aarch64-rockchip-linux-gnu-ar
+make -j4
 ```
 
 ### 常见坑
