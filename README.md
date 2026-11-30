@@ -114,6 +114,7 @@ make -j4
 ### 4. 编译项目
 
 ```bash
+export PATH=<toolchain>/bin:$PATH
 export CROSS_COMPILE=aarch64-rockchip-linux-gnu-
 make -j4
 file rk_cam_rtsp
