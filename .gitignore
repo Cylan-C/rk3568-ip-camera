@@ -1,0 +1,29 @@
+# 构建产物
+*.o
+*.d
+*.a
+built-in.o
+/rk_cam_rtsp
+/v4l2_probe
+compile_commands.json
+
+# 私有库（从 SDK 获取，不提交）
+mpp_lib/*.so
+mpp_lib/*.so.*
+
+# IDE / 缓存
+.cache/
+.vscode/
+__pycache__/
+*.swp
+*~
+
+# 运行数据
+data/metrics.csv
+*.log
+core
+core.*
+
+# 临时文件
+*.tmp
+*.bak
