@@ -25,14 +25,20 @@
 
 ![overlay example](assets/screenshots/overlay_example.jpg)
 
-### 视频
+### GIF 演示
 
-两段 720×1280 手机录屏（约 45 秒）：
+<p align="center">
+  <img src="assets/screenshots/demo_ai_off.gif" width="240" alt="AI off demo">
+  <img src="assets/screenshots/demo_ai_on.gif" width="240" alt="AI on demo">
+</p>
 
-- [AI 关闭演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_off.mp4)
-- [AI 开启演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_on.mp4)
+<p align="center">
+  <i>左：AI 关闭；右：AI 开启，检测框叠加在 RTSP 视频上。</i>
+</p>
 
-> 视频作为 GitHub Release 附件保存，避免把大文件塞进 Git 仓库。
+GIF 是从 45 秒手机录屏中截取的预览。完整 MP4 保留在本地 `release_assets/videos/`，没有提交进 Git；GitHub Release 页面也保留了 GIF 演示：
+
+- [GitHub Release v2.0-yolo](https://github.com/Cylan-C/rk3568-ip-camera/releases/tag/v2.0-yolo)
 
 ---
 
