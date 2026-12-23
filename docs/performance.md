@@ -98,6 +98,6 @@ res_*_meta.txt              resource_monitor 元信息
 
 原始 Excel 与图表：
 
-- [延时分析 1](delay_analysis_1.xlsx)
-- [延时分析 2](delay_analysis_2.xlsx)
-- [第 1 轮延时对比图](delay_comparison_1.png)
+- [延时分析 1](performance/delay_analysis_1.xlsx)
+- [延时分析 2](performance/delay_analysis_2.xlsx)
+- [第 1 轮延时对比图](performance/delay_comparison_1.png)
