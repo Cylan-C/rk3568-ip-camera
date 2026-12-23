@@ -1,0 +1,9 @@
+obj-y += video_capture/
+obj-y += encoder/
+obj-y += stream/
+obj-y += common/
+obj-y += infer/
+obj-y += image_proc/
+obj-y += overlay/
+obj-y += ai/
+obj-y += app/

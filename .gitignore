@@ -1,4 +1,4 @@
-# 构建产物
+# Build artifacts
 *.o
 *.d
 *.a
@@ -7,23 +7,30 @@ built-in.o
 /v4l2_probe
 compile_commands.json
 
-# 私有库（从 SDK 获取，不提交）
-mpp_lib/*.so
-mpp_lib/*.so.*
-
-# IDE / 缓存
+# IDE / caches
 .cache/
 .vscode/
 __pycache__/
+*.pyc
 *.swp
 *~
 
-# 运行数据
-data/metrics.csv
-*.log
-core
-core.*
+# Runtime data
+schemes/*/librga.so
+schemes/*/librknnrt.so
+schemes/*/data/
+schemes/*/metrics.csv
+*.pid
 
-# 临时文件
-*.tmp
-*.bak
+# Accuracy data / generated results
+tools/accuracy/accuracy_dump/accuracy_data*/
+tools/accuracy/accuracy_dump/accuracy_eval_results/
+tools/accuracy/accuracy_dump/model_accuracy_results*/
+tools/accuracy/accuracy_eval_results/
+tools/accuracy/model_accuracy/results/
+tools/model_convert/calib/
+
+# Large release assets / local raw data
+release_assets/
+数据测试/
+视频/

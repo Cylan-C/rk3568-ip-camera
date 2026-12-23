@@ -1,0 +1,10 @@
+pid=1025
+name=rk_cam_rtsp
+cmdline=./rk_cam_rtsp 
+interval_s=2
+duration_s=2400
+label=ai_on_osd
+clk_tck=100
+metrics_url=http://127.0.0.1:8080/metrics
+ai_enabled=1
+start=18:12:57
