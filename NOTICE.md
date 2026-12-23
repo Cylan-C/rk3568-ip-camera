@@ -14,22 +14,22 @@ MIT License，见 `LICENSE`。
 
 如果修改 live555 源码并分发，需要遵守 LGPL 的相应义务。
 
-## Rockchip MPP
+## Rockchip MPP / RGA / RKNN
 
-`mpp_include/` 为 Rockchip MPP 头文件，版权归 Rockchip。
+`mpp_include/`、`mpp_lib/`、`third_party/rga/`、`third_party/rknn/` 中包含 Rockchip MPP、RGA、RKNN 相关头文件或运行库，版权归 Rockchip 及其相应权利人。
 
-`mpp_lib/` 中的 `librockchip_mpp.so*` **不随仓库分发**，需从 Rockchip SDK 获取：
+这些文件仅用于配合本项目在 RK3568 板卡上运行和验证。请遵守 Rockchip SDK、RKNN Toolkit2 和相应组件的许可协议；如果不具备再分发条件，请在发布仓库前移除对应二进制库，并按照 README 从本地 SDK / RKNN Toolkit2 获取。
 
-```
-<SDK>/debian/binary/usr/lib/aarch64-linux-gnu/librockchip_mpp.so*
-```
+## YOLOv8 / RKNN 模型
 
-请遵守 Rockchip SDK 的许可协议。
+`models/yolov8n.onnx` 为转换前的 YOLOv8n ONNX 模型，`models/yolov8n_rga.rknn` 为量化后的 RKNN 模型。
 
-## OV8858 / rkisp
+YOLOv8 模型/权重来自 Ultralytics，相关版权和许可归 Ultralytics；使用时请遵守其许可协议。本项目只将其用于技术验证和演示。
 
-摄像头驱动、ISP 驱动属于 Rockchip BSP，未在本仓库中重新分发。
+## 演示数据
 
-## 数据
+`demo_data/` 只包含少量测试帧、对应的人工 YOLO 标签、预测框和叠加参考图，用于说明数据格式和展示检测效果。它不是完整测试集，也不声明适合用于再分发或个人数据用途。
 
-`data/` 中的测试数据由本项目采集，仅用于技术展示；不含用户隐私画面。
+## 摄像头驱动 / ISP
+
+OV8858 摄像头驱动、MIPI CSI、rkisp、rkcif 等属于 Rockchip BSP，未在本仓库中重新分发。

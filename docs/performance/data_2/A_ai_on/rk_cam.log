@@ -1,0 +1,3236 @@
+metrics: writing /mnt/My_Practice/rk3568_practice/RK_rknn_Project/7_project_add_ai/data/ai_on_A_20190214_181249/metrics.csv
+config: loaded /mnt/My_Practice/rk3568_practice/RK_rknn_Project/7_project_add_ai/config/rk_cam_rtsp.conf (1280x720@30, 4000000 bps, gop 30, rtsp 8554, queue 10, metrics 8080)
+config: ai=1 model=./models/yolov8n_rga.rknn detect=10fps overlay=1 ttl=200ms
+stream: rtsp://<board-ip>:8554/live
+stream: event loop started
+set format ok: 1280 x 720, pixelformat=0x3231564E, planes=1
+  plane[0]: sizeimage=1382400, bytesperline=1280
+buffer[0] plane[0]: len=1382400, dmabuf_fd=7
+buffer[1] plane[0]: len=1382400, dmabuf_fd=8
+buffer[2] plane[0]: len=1382400, dmabuf_fd=9
+buffer[3] plane[0]: len=1382400, dmabuf_fd=10
+buffer[4] plane[0]: len=1382400, dmabuf_fd=11
+buffer[5] plane[0]: len=1382400, dmabuf_fd=12
+buffer[6] plane[0]: len=1382400, dmabuf_fd=13
+buffer[7] plane[0]: len=1382400, dmabuf_fd=14
+export 8 buffers x 1 planes ok
+queue buffers ok
+mpp  : <packet-callback> 1280x720 (stride 1280x720), 30 fps, 4000000 bps, gop 30
+image_proc: rga
+input: n_dims=4 dims=[1,640,640,3] fmt=1 type=2 size=1228800 stride=640
+output: n_dims=4 dims=[1,64,80,80] fmt=0 type=2 size=409600 stride=0
+output: n_dims=4 dims=[1,80,80,80] fmt=0 type=2 size=512000 stride=0
+output: n_dims=4 dims=[1,1,80,80] fmt=0 type=2 size=6400 stride=0
+output: n_dims=4 dims=[1,64,40,40] fmt=0 type=2 size=102400 stride=0
+output: n_dims=4 dims=[1,80,40,40] fmt=0 type=2 size=128000 stride=0
+output: n_dims=4 dims=[1,1,40,40] fmt=0 type=2 size=1600 stride=0
+output: n_dims=4 dims=[1,64,20,20] fmt=0 type=2 size=25600 stride=0
+output: n_dims=4 dims=[1,80,20,20] fmt=0 type=2 size=32000 stride=0
+output: n_dims=4 dims=[1,1,20,20] fmt=0 type=2 size=400 stride=0
+model input: NHWC 640x640, stride=640, fd=27, virt=0x7f94025000
+overlay: 1280x720, stride=1280x720, fd=28, ptr=0x7f8f8b7000
+pipeline: ai=1 overlay=1 detect=10fps ttl=200ms
+http: metrics on 0.0.0.0:8080/metrics
+start capture ok
+pipeline: started (capture/encode/detect)
+start: capture -> encode -> rtsp://<board-ip>:8554/live
+metrics: http://<board-ip>:8080/metrics
+rga_api version 1.10.1_[0]
+mpp  : import fd=28 size=1382400 (#1)
+mpp  : encoded 30 frames, 463207 bytes
+mpp  : encoded 60 frames, 860451 bytes
+detect: 30 frames, boxes=3, infer=38.5 ms
+mpp  : encoded 90 frames, 1324526 bytes
+mpp  : encoded 120 frames, 1904134 bytes
+mpp  : encoded 150 frames, 2370834 bytes
+detect: 60 frames, boxes=3, infer=36.3 ms
+mpp  : encoded 180 frames, 2863014 bytes
+mpp  : encoded 210 frames, 3354965 bytes
+mpp  : encoded 240 frames, 3870519 bytes
+detect: 90 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 270 frames, 4392818 bytes
+mpp  : encoded 300 frames, 4851287 bytes
+mpp  : encoded 330 frames, 5370200 bytes
+detect: 120 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 360 frames, 5923570 bytes
+mpp  : encoded 390 frames, 6398671 bytes
+mpp  : encoded 420 frames, 6834393 bytes
+detect: 150 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 450 frames, 7350161 bytes
+mpp  : encoded 480 frames, 7872814 bytes
+mpp  : encoded 510 frames, 8369546 bytes
+detect: 180 frames, boxes=4, infer=39.0 ms
+mpp  : encoded 540 frames, 8877395 bytes
+mpp  : encoded 570 frames, 9372253 bytes
+mpp  : encoded 600 frames, 9885198 bytes
+detect: 210 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 630 frames, 10405741 bytes
+mpp  : encoded 660 frames, 10890231 bytes
+mpp  : encoded 690 frames, 11402788 bytes
+detect: 240 frames, boxes=4, infer=37.5 ms
+mpp  : encoded 720 frames, 11869970 bytes
+mpp  : encoded 750 frames, 12320793 bytes
+mpp  : encoded 780 frames, 12856048 bytes
+detect: 270 frames, boxes=3, infer=38.7 ms
+mpp  : encoded 810 frames, 13378137 bytes
+mpp  : encoded 840 frames, 13909583 bytes
+mpp  : encoded 870 frames, 14372005 bytes
+detect: 300 frames, boxes=4, infer=39.4 ms
+mpp  : encoded 900 frames, 14847648 bytes
+mpp  : encoded 930 frames, 15416237 bytes
+mpp  : encoded 960 frames, 15834947 bytes
+detect: 330 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 990 frames, 16346871 bytes
+mpp  : encoded 1020 frames, 16901564 bytes
+mpp  : encoded 1050 frames, 17338817 bytes
+detect: 360 frames, boxes=2, infer=37.3 ms
+mpp  : encoded 1080 frames, 17850192 bytes
+mpp  : encoded 1110 frames, 18425235 bytes
+mpp  : encoded 1140 frames, 18856659 bytes
+detect: 390 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 1170 frames, 19345692 bytes
+mpp  : encoded 1200 frames, 19857710 bytes
+mpp  : encoded 1230 frames, 20364487 bytes
+detect: 420 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 1260 frames, 20883202 bytes
+mpp  : encoded 1290 frames, 21392240 bytes
+mpp  : encoded 1320 frames, 21932629 bytes
+detect: 450 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 1350 frames, 22392550 bytes
+mpp  : encoded 1380 frames, 22892169 bytes
+mpp  : encoded 1410 frames, 23424252 bytes
+detect: 480 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 1440 frames, 23940644 bytes
+mpp  : encoded 1470 frames, 24425393 bytes
+mpp  : encoded 1500 frames, 25009909 bytes
+detect: 510 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 1530 frames, 25482623 bytes
+mpp  : encoded 1560 frames, 25952482 bytes
+mpp  : encoded 1590 frames, 26443350 bytes
+detect: 540 frames, boxes=2, infer=40.4 ms
+mpp  : encoded 1620 frames, 26991388 bytes
+mpp  : encoded 1650 frames, 27586286 bytes
+mpp  : encoded 1680 frames, 28018339 bytes
+detect: 570 frames, boxes=4, infer=37.9 ms
+mpp  : encoded 1710 frames, 28465596 bytes
+mpp  : encoded 1740 frames, 29008509 bytes
+mpp  : encoded 1770 frames, 29512998 bytes
+detect: 600 frames, boxes=3, infer=38.6 ms
+mpp  : encoded 1800 frames, 29992382 bytes
+mpp  : encoded 1830 frames, 30507287 bytes
+mpp  : encoded 1860 frames, 31049413 bytes
+detect: 630 frames, boxes=3, infer=36.6 ms
+mpp  : encoded 1890 frames, 31544601 bytes
+mpp  : encoded 1920 frames, 32127074 bytes
+mpp  : encoded 1950 frames, 32539856 bytes
+detect: 660 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 1980 frames, 33036560 bytes
+mpp  : encoded 2010 frames, 33630624 bytes
+mpp  : encoded 2040 frames, 34105045 bytes
+detect: 690 frames, boxes=2, infer=37.2 ms
+mpp  : encoded 2070 frames, 34567119 bytes
+mpp  : encoded 2100 frames, 35092861 bytes
+mpp  : encoded 2130 frames, 35486577 bytes
+detect: 720 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 2160 frames, 36026290 bytes
+mpp  : encoded 2190 frames, 36529462 bytes
+mpp  : encoded 2220 frames, 37015696 bytes
+detect: 750 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 2250 frames, 37561545 bytes
+mpp  : encoded 2280 frames, 38066127 bytes
+mpp  : encoded 2310 frames, 38568183 bytes
+detect: 780 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 2340 frames, 39074668 bytes
+mpp  : encoded 2370 frames, 39582080 bytes
+mpp  : encoded 2400 frames, 40085277 bytes
+detect: 810 frames, boxes=3, infer=40.7 ms
+mpp  : encoded 2430 frames, 40598255 bytes
+mpp  : encoded 2460 frames, 41100034 bytes
+mpp  : encoded 2490 frames, 41605842 bytes
+detect: 840 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 2520 frames, 42141021 bytes
+mpp  : encoded 2550 frames, 42604783 bytes
+mpp  : encoded 2580 frames, 43074454 bytes
+detect: 870 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 2610 frames, 43574326 bytes
+mpp  : encoded 2640 frames, 44090702 bytes
+mpp  : encoded 2670 frames, 44609567 bytes
+detect: 900 frames, boxes=1, infer=38.7 ms
+mpp  : encoded 2700 frames, 45098037 bytes
+mpp  : encoded 2730 frames, 45583942 bytes
+mpp  : encoded 2760 frames, 46101173 bytes
+detect: 930 frames, boxes=3, infer=41.0 ms
+mpp  : encoded 2790 frames, 46587431 bytes
+mpp  : encoded 2820 frames, 47074790 bytes
+mpp  : encoded 2850 frames, 47596430 bytes
+detect: 960 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 2880 frames, 48108492 bytes
+mpp  : encoded 2910 frames, 48601984 bytes
+mpp  : encoded 2940 frames, 49101083 bytes
+detect: 990 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 2970 frames, 49628184 bytes
+mpp  : encoded 3000 frames, 50130432 bytes
+mpp  : encoded 3030 frames, 50636300 bytes
+detect: 1020 frames, boxes=3, infer=39.3 ms
+mpp  : encoded 3060 frames, 51114122 bytes
+mpp  : encoded 3090 frames, 51624798 bytes
+mpp  : encoded 3120 frames, 52126254 bytes
+detect: 1050 frames, boxes=3, infer=36.5 ms
+mpp  : encoded 3150 frames, 52610485 bytes
+mpp  : encoded 3180 frames, 53160812 bytes
+mpp  : encoded 3210 frames, 53605246 bytes
+detect: 1080 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 3240 frames, 54115390 bytes
+mpp  : encoded 3270 frames, 54617015 bytes
+mpp  : encoded 3300 frames, 55072713 bytes
+detect: 1110 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 3330 frames, 55598372 bytes
+mpp  : encoded 3360 frames, 56117393 bytes
+mpp  : encoded 3390 frames, 56637573 bytes
+detect: 1140 frames, boxes=3, infer=40.1 ms
+mpp  : encoded 3420 frames, 57086421 bytes
+mpp  : encoded 3450 frames, 57618768 bytes
+mpp  : encoded 3480 frames, 58136776 bytes
+detect: 1170 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 3510 frames, 58638533 bytes
+mpp  : encoded 3540 frames, 59138783 bytes
+mpp  : encoded 3570 frames, 59655224 bytes
+detect: 1200 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 3600 frames, 60175823 bytes
+mpp  : encoded 3630 frames, 60730601 bytes
+mpp  : encoded 3660 frames, 61174786 bytes
+detect: 1230 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 3690 frames, 61700597 bytes
+mpp  : encoded 3720 frames, 62188802 bytes
+mpp  : encoded 3750 frames, 62650703 bytes
+detect: 1260 frames, boxes=2, infer=38.9 ms
+mpp  : encoded 3780 frames, 63163373 bytes
+mpp  : encoded 3810 frames, 63704310 bytes
+mpp  : encoded 3840 frames, 64179744 bytes
+detect: 1290 frames, boxes=1, infer=39.0 ms
+mpp  : encoded 3870 frames, 64680938 bytes
+mpp  : encoded 3900 frames, 65164313 bytes
+mpp  : encoded 3930 frames, 65679449 bytes
+detect: 1320 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 3960 frames, 66219060 bytes
+mpp  : encoded 3990 frames, 66702002 bytes
+mpp  : encoded 4020 frames, 67181435 bytes
+detect: 1350 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 4050 frames, 67683877 bytes
+mpp  : encoded 4080 frames, 68195488 bytes
+mpp  : encoded 4110 frames, 68709758 bytes
+detect: 1380 frames, boxes=1, infer=39.4 ms
+mpp  : encoded 4140 frames, 69210071 bytes
+mpp  : encoded 4170 frames, 69686042 bytes
+mpp  : encoded 4200 frames, 70210146 bytes
+detect: 1410 frames, boxes=1, infer=40.1 ms
+mpp  : encoded 4230 frames, 70752612 bytes
+mpp  : encoded 4260 frames, 71227728 bytes
+mpp  : encoded 4290 frames, 71733248 bytes
+detect: 1440 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 4320 frames, 72217027 bytes
+mpp  : encoded 4350 frames, 72720488 bytes
+mpp  : encoded 4380 frames, 73242484 bytes
+detect: 1470 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 4410 frames, 73733439 bytes
+mpp  : encoded 4440 frames, 74227107 bytes
+mpp  : encoded 4470 frames, 74796551 bytes
+detect: 1500 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 4500 frames, 75234443 bytes
+mpp  : encoded 4530 frames, 75743510 bytes
+mpp  : encoded 4560 frames, 76184617 bytes
+detect: 1530 frames, boxes=3, infer=41.4 ms
+mpp  : encoded 4590 frames, 76713151 bytes
+mpp  : encoded 4620 frames, 77260648 bytes
+mpp  : encoded 4650 frames, 77747733 bytes
+detect: 1560 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 4680 frames, 78240031 bytes
+mpp  : encoded 4710 frames, 78731288 bytes
+mpp  : encoded 4740 frames, 79198001 bytes
+detect: 1590 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 4770 frames, 79718889 bytes
+mpp  : encoded 4800 frames, 80274073 bytes
+mpp  : encoded 4830 frames, 80732430 bytes
+detect: 1620 frames, boxes=3, infer=36.7 ms
+mpp  : encoded 4860 frames, 81191831 bytes
+mpp  : encoded 4890 frames, 81787189 bytes
+mpp  : encoded 4920 frames, 82210548 bytes
+detect: 1650 frames, boxes=3, infer=39.6 ms
+mpp  : encoded 4950 frames, 82745782 bytes
+mpp  : encoded 4980 frames, 83231184 bytes
+mpp  : encoded 5010 frames, 83746209 bytes
+detect: 1680 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 5040 frames, 84243101 bytes
+mpp  : encoded 5070 frames, 84776544 bytes
+mpp  : encoded 5100 frames, 85272069 bytes
+detect: 1710 frames, boxes=3, infer=38.6 ms
+mpp  : encoded 5130 frames, 85766426 bytes
+mpp  : encoded 5160 frames, 86276526 bytes
+mpp  : encoded 5190 frames, 86784224 bytes
+detect: 1740 frames, boxes=1, infer=39.3 ms
+mpp  : encoded 5220 frames, 87339688 bytes
+mpp  : encoded 5250 frames, 87791677 bytes
+mpp  : encoded 5280 frames, 88294424 bytes
+detect: 1770 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 5310 frames, 88753617 bytes
+mpp  : encoded 5340 frames, 89254994 bytes
+mpp  : encoded 5370 frames, 89831292 bytes
+detect: 1800 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 5400 frames, 90257549 bytes
+mpp  : encoded 5430 frames, 90711515 bytes
+mpp  : encoded 5460 frames, 91353914 bytes
+detect: 1830 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 5490 frames, 91773665 bytes
+mpp  : encoded 5520 frames, 92236597 bytes
+mpp  : encoded 5550 frames, 92866642 bytes
+detect: 1860 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 5580 frames, 93211566 bytes
+mpp  : encoded 5610 frames, 93724052 bytes
+mpp  : encoded 5640 frames, 94337762 bytes
+detect: 1890 frames, boxes=1, infer=37.7 ms
+mpp  : encoded 5670 frames, 94823294 bytes
+mpp  : encoded 5700 frames, 95289896 bytes
+mpp  : encoded 5730 frames, 95785794 bytes
+detect: 1920 frames, boxes=2, infer=38.5 ms
+mpp  : encoded 5760 frames, 96286214 bytes
+mpp  : encoded 5790 frames, 96824365 bytes
+mpp  : encoded 5820 frames, 97319649 bytes
+detect: 1950 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 5850 frames, 97830252 bytes
+mpp  : encoded 5880 frames, 98296352 bytes
+mpp  : encoded 5910 frames, 98827030 bytes
+detect: 1980 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 5940 frames, 99342981 bytes
+mpp  : encoded 5970 frames, 99868651 bytes
+mpp  : encoded 6000 frames, 100318851 bytes
+detect: 2010 frames, boxes=1, infer=39.5 ms
+mpp  : encoded 6030 frames, 100811027 bytes
+mpp  : encoded 6060 frames, 101326986 bytes
+mpp  : encoded 6090 frames, 101854910 bytes
+detect: 2040 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 6120 frames, 102351506 bytes
+mpp  : encoded 6150 frames, 102834271 bytes
+mpp  : encoded 6180 frames, 103338373 bytes
+detect: 2070 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 6210 frames, 103853072 bytes
+mpp  : encoded 6240 frames, 104375967 bytes
+mpp  : encoded 6270 frames, 104857573 bytes
+detect: 2100 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 6300 frames, 105384795 bytes
+mpp  : encoded 6330 frames, 105829237 bytes
+mpp  : encoded 6360 frames, 106326374 bytes
+detect: 2130 frames, boxes=1, infer=39.4 ms
+mpp  : encoded 6390 frames, 106835754 bytes
+mpp  : encoded 6420 frames, 107422626 bytes
+mpp  : encoded 6450 frames, 107846101 bytes
+detect: 2160 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 6480 frames, 108344324 bytes
+mpp  : encoded 6510 frames, 108868089 bytes
+mpp  : encoded 6540 frames, 109349753 bytes
+detect: 2190 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 6570 frames, 109857175 bytes
+mpp  : encoded 6600 frames, 110316948 bytes
+mpp  : encoded 6630 frames, 110850116 bytes
+detect: 2220 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 6660 frames, 111330455 bytes
+mpp  : encoded 6690 frames, 111827375 bytes
+mpp  : encoded 6720 frames, 112367542 bytes
+detect: 2250 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 6750 frames, 112782761 bytes
+mpp  : encoded 6780 frames, 113300745 bytes
+mpp  : encoded 6810 frames, 113819216 bytes
+detect: 2280 frames, boxes=2, infer=38.9 ms
+mpp  : encoded 6840 frames, 114349449 bytes
+mpp  : encoded 6870 frames, 114834667 bytes
+mpp  : encoded 6900 frames, 115398287 bytes
+detect: 2310 frames, boxes=1, infer=36.8 ms
+mpp  : encoded 6930 frames, 115936104 bytes
+mpp  : encoded 6960 frames, 116388571 bytes
+mpp  : encoded 6990 frames, 116954243 bytes
+detect: 2340 frames, boxes=2, infer=37.8 ms
+mpp  : encoded 7020 frames, 117414840 bytes
+mpp  : encoded 7050 frames, 117871971 bytes
+mpp  : encoded 7080 frames, 118408038 bytes
+detect: 2370 frames, boxes=3, infer=38.6 ms
+mpp  : encoded 7110 frames, 118891340 bytes
+mpp  : encoded 7140 frames, 119424141 bytes
+mpp  : encoded 7170 frames, 119936820 bytes
+detect: 2400 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 7200 frames, 120485321 bytes
+mpp  : encoded 7230 frames, 120861020 bytes
+mpp  : encoded 7260 frames, 121325433 bytes
+detect: 2430 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 7290 frames, 121897154 bytes
+mpp  : encoded 7320 frames, 122422358 bytes
+mpp  : encoded 7350 frames, 122932228 bytes
+detect: 2460 frames, boxes=2, infer=36.7 ms
+mpp  : encoded 7380 frames, 123406254 bytes
+mpp  : encoded 7410 frames, 123907862 bytes
+mpp  : encoded 7440 frames, 124410555 bytes
+detect: 2490 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 7470 frames, 124927376 bytes
+mpp  : encoded 7500 frames, 125448917 bytes
+mpp  : encoded 7530 frames, 125914828 bytes
+detect: 2520 frames, boxes=2, infer=40.8 ms
+mpp  : encoded 7560 frames, 126427769 bytes
+mpp  : encoded 7590 frames, 126947248 bytes
+mpp  : encoded 7620 frames, 127512472 bytes
+detect: 2550 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 7650 frames, 127925809 bytes
+mpp  : encoded 7680 frames, 128429502 bytes
+mpp  : encoded 7710 frames, 128961040 bytes
+detect: 2580 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 7740 frames, 129462664 bytes
+mpp  : encoded 7770 frames, 129936202 bytes
+mpp  : encoded 7800 frames, 130414972 bytes
+detect: 2610 frames, boxes=2, infer=37.8 ms
+mpp  : encoded 7830 frames, 130897924 bytes
+mpp  : encoded 7860 frames, 131436836 bytes
+mpp  : encoded 7890 frames, 131961397 bytes
+detect: 2640 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 7920 frames, 132416288 bytes
+mpp  : encoded 7950 frames, 132959643 bytes
+mpp  : encoded 7980 frames, 133430827 bytes
+detect: 2670 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 8010 frames, 133924050 bytes
+mpp  : encoded 8040 frames, 134427937 bytes
+mpp  : encoded 8070 frames, 135069376 bytes
+detect: 2700 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 8100 frames, 135427481 bytes
+mpp  : encoded 8130 frames, 135902722 bytes
+mpp  : encoded 8160 frames, 136452908 bytes
+detect: 2730 frames, boxes=1, infer=39.5 ms
+mpp  : encoded 8190 frames, 136972156 bytes
+mpp  : encoded 8220 frames, 137528175 bytes
+mpp  : encoded 8250 frames, 137910355 bytes
+detect: 2760 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 8280 frames, 138355300 bytes
+mpp  : encoded 8310 frames, 138921062 bytes
+mpp  : encoded 8340 frames, 139470504 bytes
+detect: 2790 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 8370 frames, 139892544 bytes
+mpp  : encoded 8400 frames, 140422802 bytes
+mpp  : encoded 8430 frames, 140984278 bytes
+detect: 2820 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 8460 frames, 141430813 bytes
+mpp  : encoded 8490 frames, 141853504 bytes
+mpp  : encoded 8520 frames, 142415992 bytes
+detect: 2850 frames, boxes=2, infer=39.6 ms
+mpp  : encoded 8550 frames, 142896474 bytes
+mpp  : encoded 8580 frames, 143415698 bytes
+mpp  : encoded 8610 frames, 143925613 bytes
+detect: 2880 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 8640 frames, 144496078 bytes
+mpp  : encoded 8670 frames, 144934613 bytes
+mpp  : encoded 8700 frames, 145417093 bytes
+detect: 2910 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 8730 frames, 145898107 bytes
+mpp  : encoded 8760 frames, 146425058 bytes
+mpp  : encoded 8790 frames, 146975227 bytes
+detect: 2940 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 8820 frames, 147444755 bytes
+mpp  : encoded 8850 frames, 147969605 bytes
+mpp  : encoded 8880 frames, 148491933 bytes
+detect: 2970 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 8910 frames, 148969092 bytes
+mpp  : encoded 8940 frames, 149450814 bytes
+mpp  : encoded 8970 frames, 149912709 bytes
+detect: 3000 frames, boxes=3, infer=39.2 ms
+mpp  : encoded 9000 frames, 150407113 bytes
+mpp  : encoded 9030 frames, 150910863 bytes
+mpp  : encoded 9060 frames, 151420242 bytes
+detect: 3030 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 9090 frames, 151936596 bytes
+mpp  : encoded 9120 frames, 152472580 bytes
+mpp  : encoded 9150 frames, 152996105 bytes
+detect: 3060 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 9180 frames, 153473165 bytes
+mpp  : encoded 9210 frames, 153968037 bytes
+mpp  : encoded 9240 frames, 154476830 bytes
+detect: 3090 frames, boxes=4, infer=37.7 ms
+mpp  : encoded 9270 frames, 154964307 bytes
+mpp  : encoded 9300 frames, 155466085 bytes
+mpp  : encoded 9330 frames, 155970845 bytes
+detect: 3120 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 9360 frames, 156486394 bytes
+mpp  : encoded 9390 frames, 157010756 bytes
+mpp  : encoded 9420 frames, 157496073 bytes
+detect: 3150 frames, boxes=2, infer=37.8 ms
+mpp  : encoded 9450 frames, 158018335 bytes
+mpp  : encoded 9480 frames, 158537676 bytes
+mpp  : encoded 9510 frames, 159042364 bytes
+detect: 3180 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 9540 frames, 159509463 bytes
+mpp  : encoded 9570 frames, 159964867 bytes
+mpp  : encoded 9600 frames, 160476630 bytes
+detect: 3210 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 9630 frames, 160994614 bytes
+mpp  : encoded 9660 frames, 161505256 bytes
+mpp  : encoded 9690 frames, 162002881 bytes
+detect: 3240 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 9720 frames, 162563158 bytes
+mpp  : encoded 9750 frames, 163016365 bytes
+mpp  : encoded 9780 frames, 163497497 bytes
+detect: 3270 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 9810 frames, 164082068 bytes
+mpp  : encoded 9840 frames, 164547435 bytes
+mpp  : encoded 9870 frames, 165040408 bytes
+detect: 3300 frames, boxes=2, infer=37.2 ms
+mpp  : encoded 9900 frames, 165541250 bytes
+mpp  : encoded 9930 frames, 166002672 bytes
+mpp  : encoded 9960 frames, 166526253 bytes
+detect: 3330 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 9990 frames, 167037289 bytes
+mpp  : encoded 10020 frames, 167548549 bytes
+mpp  : encoded 10050 frames, 168075343 bytes
+detect: 3360 frames, boxes=3, infer=36.4 ms
+mpp  : encoded 10080 frames, 168592971 bytes
+mpp  : encoded 10110 frames, 169134286 bytes
+mpp  : encoded 10140 frames, 169594482 bytes
+detect: 3390 frames, boxes=1, infer=36.9 ms
+mpp  : encoded 10170 frames, 170098920 bytes
+mpp  : encoded 10200 frames, 170578329 bytes
+mpp  : encoded 10230 frames, 171086527 bytes
+detect: 3420 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 10260 frames, 171577646 bytes
+mpp  : encoded 10290 frames, 172061041 bytes
+mpp  : encoded 10320 frames, 172585712 bytes
+detect: 3450 frames, boxes=1, infer=36.6 ms
+mpp  : encoded 10350 frames, 173077679 bytes
+mpp  : encoded 10380 frames, 173598112 bytes
+mpp  : encoded 10410 frames, 174113301 bytes
+detect: 3480 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 10440 frames, 174587277 bytes
+mpp  : encoded 10470 frames, 175100227 bytes
+mpp  : encoded 10500 frames, 175610018 bytes
+detect: 3510 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 10530 frames, 176120335 bytes
+mpp  : encoded 10560 frames, 176621026 bytes
+mpp  : encoded 10590 frames, 177070560 bytes
+detect: 3540 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 10620 frames, 177607074 bytes
+mpp  : encoded 10650 frames, 178070717 bytes
+mpp  : encoded 10680 frames, 178553088 bytes
+detect: 3570 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 10710 frames, 179066055 bytes
+mpp  : encoded 10740 frames, 179566762 bytes
+detect: 3600 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 10770 frames, 180054026 bytes
+mpp  : encoded 10800 frames, 180553894 bytes
+mpp  : encoded 10830 frames, 181069558 bytes
+detect: 3630 frames, boxes=4, infer=38.0 ms
+mpp  : encoded 10860 frames, 181586486 bytes
+mpp  : encoded 10890 frames, 182054834 bytes
+mpp  : encoded 10920 frames, 182535097 bytes
+detect: 3660 frames, boxes=4, infer=38.6 ms
+mpp  : encoded 10950 frames, 183066251 bytes
+mpp  : encoded 10980 frames, 183577581 bytes
+mpp  : encoded 11010 frames, 184056577 bytes
+detect: 3690 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 11040 frames, 184563334 bytes
+mpp  : encoded 11070 frames, 185060991 bytes
+mpp  : encoded 11100 frames, 185558239 bytes
+detect: 3720 frames, boxes=4, infer=39.0 ms
+mpp  : encoded 11130 frames, 186048445 bytes
+mpp  : encoded 11160 frames, 186567811 bytes
+mpp  : encoded 11190 frames, 187059604 bytes
+detect: 3750 frames, boxes=4, infer=38.7 ms
+mpp  : encoded 11220 frames, 187571943 bytes
+mpp  : encoded 11250 frames, 188096697 bytes
+mpp  : encoded 11280 frames, 188612914 bytes
+detect: 3780 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 11310 frames, 189079146 bytes
+mpp  : encoded 11340 frames, 189583563 bytes
+mpp  : encoded 11370 frames, 190101865 bytes
+detect: 3810 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 11400 frames, 190603639 bytes
+mpp  : encoded 11430 frames, 191158535 bytes
+mpp  : encoded 11460 frames, 191671886 bytes
+detect: 3840 frames, boxes=3, infer=38.7 ms
+mpp  : encoded 11490 frames, 192129946 bytes
+mpp  : encoded 11520 frames, 192597922 bytes
+mpp  : encoded 11550 frames, 193087662 bytes
+detect: 3870 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 11580 frames, 193626052 bytes
+mpp  : encoded 11610 frames, 194163536 bytes
+mpp  : encoded 11640 frames, 194620983 bytes
+detect: 3900 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 11670 frames, 195124335 bytes
+mpp  : encoded 11700 frames, 195618905 bytes
+mpp  : encoded 11730 frames, 196105530 bytes
+detect: 3930 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 11760 frames, 196612763 bytes
+mpp  : encoded 11790 frames, 197128000 bytes
+mpp  : encoded 11820 frames, 197632355 bytes
+detect: 3960 frames, boxes=2, infer=38.7 ms
+mpp  : encoded 11850 frames, 198183285 bytes
+mpp  : encoded 11880 frames, 198640372 bytes
+mpp  : encoded 11910 frames, 199138783 bytes
+detect: 3990 frames, boxes=2, infer=40.9 ms
+mpp  : encoded 11940 frames, 199637614 bytes
+mpp  : encoded 11970 frames, 200154305 bytes
+mpp  : encoded 12000 frames, 200671272 bytes
+detect: 4020 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 12030 frames, 201159653 bytes
+mpp  : encoded 12060 frames, 201645169 bytes
+mpp  : encoded 12090 frames, 202138439 bytes
+detect: 4050 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 12120 frames, 202604465 bytes
+mpp  : encoded 12150 frames, 203124193 bytes
+mpp  : encoded 12180 frames, 203662053 bytes
+detect: 4080 frames, boxes=3, infer=38.8 ms
+mpp  : encoded 12210 frames, 204148128 bytes
+mpp  : encoded 12240 frames, 204625909 bytes
+mpp  : encoded 12270 frames, 205139954 bytes
+detect: 4110 frames, boxes=1, infer=42.8 ms
+mpp  : encoded 12300 frames, 205591490 bytes
+mpp  : encoded 12330 frames, 206118600 bytes
+mpp  : encoded 12360 frames, 206622118 bytes
+detect: 4140 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 12390 frames, 207112171 bytes
+mpp  : encoded 12420 frames, 207616351 bytes
+mpp  : encoded 12450 frames, 208107933 bytes
+detect: 4170 frames, boxes=2, infer=37.3 ms
+mpp  : encoded 12480 frames, 208619027 bytes
+mpp  : encoded 12510 frames, 209170618 bytes
+mpp  : encoded 12540 frames, 209605181 bytes
+detect: 4200 frames, boxes=1, infer=39.8 ms
+mpp  : encoded 12570 frames, 210101175 bytes
+mpp  : encoded 12600 frames, 210623555 bytes
+mpp  : encoded 12630 frames, 211182919 bytes
+detect: 4230 frames, boxes=3, infer=38.5 ms
+mpp  : encoded 12660 frames, 211587809 bytes
+mpp  : encoded 12690 frames, 212103756 bytes
+mpp  : encoded 12720 frames, 212685012 bytes
+detect: 4260 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 12750 frames, 213130458 bytes
+mpp  : encoded 12780 frames, 213638005 bytes
+mpp  : encoded 12810 frames, 214155463 bytes
+detect: 4290 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 12840 frames, 214659722 bytes
+mpp  : encoded 12870 frames, 215131101 bytes
+mpp  : encoded 12900 frames, 215642891 bytes
+detect: 4320 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 12930 frames, 216120555 bytes
+mpp  : encoded 12960 frames, 216564223 bytes
+mpp  : encoded 12990 frames, 217092594 bytes
+detect: 4350 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 13020 frames, 217606876 bytes
+mpp  : encoded 13050 frames, 218137246 bytes
+mpp  : encoded 13080 frames, 218654711 bytes
+detect: 4380 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 13110 frames, 219168796 bytes
+mpp  : encoded 13140 frames, 219641819 bytes
+mpp  : encoded 13170 frames, 220183204 bytes
+detect: 4410 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 13200 frames, 220665111 bytes
+mpp  : encoded 13230 frames, 221202190 bytes
+mpp  : encoded 13260 frames, 221642943 bytes
+detect: 4440 frames, boxes=2, infer=37.0 ms
+mpp  : encoded 13290 frames, 222086754 bytes
+mpp  : encoded 13320 frames, 222637422 bytes
+mpp  : encoded 13350 frames, 223146202 bytes
+detect: 4470 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 13380 frames, 223656682 bytes
+mpp  : encoded 13410 frames, 224131347 bytes
+mpp  : encoded 13440 frames, 224670404 bytes
+detect: 4500 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 13470 frames, 225192524 bytes
+mpp  : encoded 13500 frames, 225680495 bytes
+mpp  : encoded 13530 frames, 226154442 bytes
+detect: 4530 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 13560 frames, 226716160 bytes
+mpp  : encoded 13590 frames, 227263710 bytes
+mpp  : encoded 13620 frames, 227700771 bytes
+detect: 4560 frames, boxes=1, infer=39.0 ms
+mpp  : encoded 13650 frames, 228243150 bytes
+mpp  : encoded 13680 frames, 228684161 bytes
+mpp  : encoded 13710 frames, 229233053 bytes
+detect: 4590 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 13740 frames, 229736704 bytes
+mpp  : encoded 13770 frames, 230203281 bytes
+mpp  : encoded 13800 frames, 230703009 bytes
+detect: 4620 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 13830 frames, 231129360 bytes
+mpp  : encoded 13860 frames, 231664837 bytes
+mpp  : encoded 13890 frames, 232186461 bytes
+detect: 4650 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 13920 frames, 232695804 bytes
+mpp  : encoded 13950 frames, 233211888 bytes
+mpp  : encoded 13980 frames, 233723004 bytes
+detect: 4680 frames, boxes=3, infer=39.5 ms
+mpp  : encoded 14010 frames, 234320855 bytes
+mpp  : encoded 14040 frames, 234709487 bytes
+mpp  : encoded 14070 frames, 235184154 bytes
+detect: 4710 frames, boxes=2, infer=40.8 ms
+mpp  : encoded 14100 frames, 235714239 bytes
+mpp  : encoded 14130 frames, 236268767 bytes
+mpp  : encoded 14160 frames, 236742932 bytes
+detect: 4740 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 14190 frames, 237204897 bytes
+mpp  : encoded 14220 frames, 237762472 bytes
+mpp  : encoded 14250 frames, 238338955 bytes
+detect: 4770 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 14280 frames, 238768931 bytes
+mpp  : encoded 14310 frames, 239245274 bytes
+mpp  : encoded 14340 frames, 239770048 bytes
+detect: 4800 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 14370 frames, 240304359 bytes
+mpp  : encoded 14400 frames, 240795542 bytes
+mpp  : encoded 14430 frames, 241274518 bytes
+detect: 4830 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 14460 frames, 241779986 bytes
+mpp  : encoded 14490 frames, 242278101 bytes
+mpp  : encoded 14520 frames, 242776204 bytes
+detect: 4860 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 14550 frames, 243278017 bytes
+mpp  : encoded 14580 frames, 243768583 bytes
+mpp  : encoded 14610 frames, 244317065 bytes
+detect: 4890 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 14640 frames, 244795302 bytes
+mpp  : encoded 14670 frames, 245367095 bytes
+mpp  : encoded 14700 frames, 245777171 bytes
+detect: 4920 frames, boxes=3, infer=39.3 ms
+mpp  : encoded 14730 frames, 246285083 bytes
+mpp  : encoded 14760 frames, 246806396 bytes
+mpp  : encoded 14790 frames, 247343867 bytes
+detect: 4950 frames, boxes=3, infer=39.2 ms
+mpp  : encoded 14820 frames, 247810952 bytes
+mpp  : encoded 14850 frames, 248291129 bytes
+mpp  : encoded 14880 frames, 248811044 bytes
+detect: 4980 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 14910 frames, 249389274 bytes
+mpp  : encoded 14940 frames, 249836030 bytes
+mpp  : encoded 14970 frames, 250327930 bytes
+detect: 5010 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 15000 frames, 250840389 bytes
+mpp  : encoded 15030 frames, 251283233 bytes
+mpp  : encoded 15060 frames, 251796050 bytes
+detect: 5040 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 15090 frames, 252310723 bytes
+mpp  : encoded 15120 frames, 252788871 bytes
+mpp  : encoded 15150 frames, 253313585 bytes
+detect: 5070 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 15180 frames, 253837521 bytes
+mpp  : encoded 15210 frames, 254333572 bytes
+mpp  : encoded 15240 frames, 254823990 bytes
+detect: 5100 frames, boxes=3, infer=37.3 ms
+mpp  : encoded 15270 frames, 255331739 bytes
+mpp  : encoded 15300 frames, 255834200 bytes
+mpp  : encoded 15330 frames, 256332798 bytes
+detect: 5130 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 15360 frames, 256801965 bytes
+mpp  : encoded 15390 frames, 257315607 bytes
+mpp  : encoded 15420 frames, 257806464 bytes
+detect: 5160 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 15450 frames, 258314659 bytes
+mpp  : encoded 15480 frames, 258812991 bytes
+mpp  : encoded 15510 frames, 259295341 bytes
+detect: 5190 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 15540 frames, 259812750 bytes
+mpp  : encoded 15570 frames, 260319238 bytes
+mpp  : encoded 15600 frames, 260839545 bytes
+detect: 5220 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 15630 frames, 261342613 bytes
+mpp  : encoded 15660 frames, 261854135 bytes
+mpp  : encoded 15690 frames, 262328724 bytes
+detect: 5250 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 15720 frames, 262831062 bytes
+mpp  : encoded 15750 frames, 263340337 bytes
+mpp  : encoded 15780 frames, 263839060 bytes
+detect: 5280 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 15810 frames, 264338443 bytes
+mpp  : encoded 15840 frames, 264868846 bytes
+mpp  : encoded 15870 frames, 265411551 bytes
+detect: 5310 frames, boxes=1, infer=37.0 ms
+mpp  : encoded 15900 frames, 265885849 bytes
+mpp  : encoded 15930 frames, 266423013 bytes
+mpp  : encoded 15960 frames, 266891253 bytes
+detect: 5340 frames, boxes=1, infer=39.3 ms
+mpp  : encoded 15990 frames, 267393536 bytes
+mpp  : encoded 16020 frames, 267863991 bytes
+mpp  : encoded 16050 frames, 268358793 bytes
+detect: 5370 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 16080 frames, 268866025 bytes
+mpp  : encoded 16110 frames, 269369186 bytes
+mpp  : encoded 16140 frames, 269921328 bytes
+detect: 5400 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 16170 frames, 270336355 bytes
+mpp  : encoded 16200 frames, 270859073 bytes
+mpp  : encoded 16230 frames, 271376130 bytes
+detect: 5430 frames, boxes=4, infer=38.3 ms
+mpp  : encoded 16260 frames, 271840041 bytes
+mpp  : encoded 16290 frames, 272336464 bytes
+mpp  : encoded 16320 frames, 272878177 bytes
+detect: 5460 frames, boxes=4, infer=39.0 ms
+mpp  : encoded 16350 frames, 273419241 bytes
+mpp  : encoded 16380 frames, 273868016 bytes
+mpp  : encoded 16410 frames, 274390938 bytes
+detect: 5490 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 16440 frames, 274873711 bytes
+mpp  : encoded 16470 frames, 275360163 bytes
+mpp  : encoded 16500 frames, 275929177 bytes
+detect: 5520 frames, boxes=4, infer=38.4 ms
+mpp  : encoded 16530 frames, 276360729 bytes
+mpp  : encoded 16560 frames, 276877638 bytes
+mpp  : encoded 16590 frames, 277412009 bytes
+detect: 5550 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 16620 frames, 277921066 bytes
+mpp  : encoded 16650 frames, 278400728 bytes
+mpp  : encoded 16680 frames, 278899224 bytes
+detect: 5580 frames, boxes=1, infer=36.5 ms
+mpp  : encoded 16710 frames, 279438268 bytes
+mpp  : encoded 16740 frames, 279941743 bytes
+mpp  : encoded 16770 frames, 280432416 bytes
+detect: 5610 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 16800 frames, 280930811 bytes
+mpp  : encoded 16830 frames, 281458094 bytes
+mpp  : encoded 16860 frames, 281948781 bytes
+detect: 5640 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 16890 frames, 282479296 bytes
+mpp  : encoded 16920 frames, 282991481 bytes
+mpp  : encoded 16950 frames, 283479826 bytes
+detect: 5670 frames, boxes=0, infer=38.6 ms
+mpp  : encoded 16980 frames, 284018833 bytes
+mpp  : encoded 17010 frames, 284479248 bytes
+mpp  : encoded 17040 frames, 284932077 bytes
+detect: 5700 frames, boxes=0, infer=41.2 ms
+mpp  : encoded 17070 frames, 285497702 bytes
+mpp  : encoded 17100 frames, 285973886 bytes
+mpp  : encoded 17130 frames, 286457861 bytes
+detect: 5730 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 17160 frames, 286972589 bytes
+mpp  : encoded 17190 frames, 287486152 bytes
+mpp  : encoded 17220 frames, 288007626 bytes
+detect: 5760 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 17250 frames, 288564832 bytes
+mpp  : encoded 17280 frames, 288996596 bytes
+mpp  : encoded 17310 frames, 289502902 bytes
+detect: 5790 frames, boxes=2, infer=40.3 ms
+mpp  : encoded 17340 frames, 289993609 bytes
+mpp  : encoded 17370 frames, 290486075 bytes
+mpp  : encoded 17400 frames, 291004262 bytes
+detect: 5820 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 17430 frames, 291490698 bytes
+mpp  : encoded 17460 frames, 291974895 bytes
+mpp  : encoded 17490 frames, 292483928 bytes
+detect: 5850 frames, boxes=1, infer=37.7 ms
+mpp  : encoded 17520 frames, 293025598 bytes
+mpp  : encoded 17550 frames, 293482765 bytes
+mpp  : encoded 17580 frames, 293969289 bytes
+detect: 5880 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 17610 frames, 294451797 bytes
+mpp  : encoded 17640 frames, 295025744 bytes
+mpp  : encoded 17670 frames, 295468625 bytes
+detect: 5910 frames, boxes=1, infer=39.4 ms
+mpp  : encoded 17700 frames, 295977813 bytes
+mpp  : encoded 17730 frames, 296502278 bytes
+mpp  : encoded 17760 frames, 296983682 bytes
+detect: 5940 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 17790 frames, 297502555 bytes
+mpp  : encoded 17820 frames, 298032881 bytes
+mpp  : encoded 17850 frames, 298520229 bytes
+detect: 5970 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 17880 frames, 299010089 bytes
+mpp  : encoded 17910 frames, 299600447 bytes
+mpp  : encoded 17940 frames, 300058584 bytes
+detect: 6000 frames, boxes=2, infer=36.5 ms
+mpp  : encoded 17970 frames, 300492281 bytes
+mpp  : encoded 18000 frames, 300996104 bytes
+mpp  : encoded 18030 frames, 301520566 bytes
+detect: 6030 frames, boxes=1, infer=39.6 ms
+mpp  : encoded 18060 frames, 302025846 bytes
+mpp  : encoded 18090 frames, 302521578 bytes
+mpp  : encoded 18120 frames, 303031427 bytes
+detect: 6060 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 18150 frames, 303516457 bytes
+mpp  : encoded 18180 frames, 304028731 bytes
+mpp  : encoded 18210 frames, 304436054 bytes
+detect: 6090 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 18240 frames, 304990717 bytes
+mpp  : encoded 18270 frames, 305513341 bytes
+mpp  : encoded 18300 frames, 306065029 bytes
+detect: 6120 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 18330 frames, 306521893 bytes
+mpp  : encoded 18360 frames, 306961139 bytes
+mpp  : encoded 18390 frames, 307515901 bytes
+detect: 6150 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 18420 frames, 308049118 bytes
+mpp  : encoded 18450 frames, 308547880 bytes
+mpp  : encoded 18480 frames, 309024748 bytes
+detect: 6180 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 18510 frames, 309537456 bytes
+mpp  : encoded 18540 frames, 310041612 bytes
+mpp  : encoded 18570 frames, 310530000 bytes
+detect: 6210 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 18600 frames, 311023040 bytes
+mpp  : encoded 18630 frames, 311550173 bytes
+mpp  : encoded 18660 frames, 312082801 bytes
+detect: 6240 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 18690 frames, 312582595 bytes
+mpp  : encoded 18720 frames, 313032977 bytes
+mpp  : encoded 18750 frames, 313536620 bytes
+detect: 6270 frames, boxes=1, infer=37.2 ms
+mpp  : encoded 18780 frames, 314043683 bytes
+mpp  : encoded 18810 frames, 314533107 bytes
+mpp  : encoded 18840 frames, 315051147 bytes
+detect: 6300 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 18870 frames, 315539357 bytes
+mpp  : encoded 18900 frames, 316056268 bytes
+mpp  : encoded 18930 frames, 316570525 bytes
+detect: 6330 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 18960 frames, 317062913 bytes
+mpp  : encoded 18990 frames, 317603447 bytes
+mpp  : encoded 19020 frames, 318078457 bytes
+detect: 6360 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 19050 frames, 318612036 bytes
+mpp  : encoded 19080 frames, 319089612 bytes
+mpp  : encoded 19110 frames, 319580244 bytes
+detect: 6390 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 19140 frames, 320086000 bytes
+mpp  : encoded 19170 frames, 320604547 bytes
+mpp  : encoded 19200 frames, 321055671 bytes
+detect: 6420 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 19230 frames, 321576967 bytes
+mpp  : encoded 19260 frames, 322059587 bytes
+mpp  : encoded 19290 frames, 322534758 bytes
+detect: 6450 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 19320 frames, 323155274 bytes
+mpp  : encoded 19350 frames, 323605212 bytes
+mpp  : encoded 19380 frames, 324115832 bytes
+detect: 6480 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 19410 frames, 324569471 bytes
+mpp  : encoded 19440 frames, 325060754 bytes
+mpp  : encoded 19470 frames, 325592308 bytes
+detect: 6510 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 19500 frames, 325980963 bytes
+mpp  : encoded 19530 frames, 326587817 bytes
+mpp  : encoded 19560 frames, 327040935 bytes
+detect: 6540 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 19590 frames, 327583019 bytes
+mpp  : encoded 19620 frames, 328063500 bytes
+mpp  : encoded 19650 frames, 328555497 bytes
+detect: 6570 frames, boxes=1, infer=36.3 ms
+mpp  : encoded 19680 frames, 329091150 bytes
+mpp  : encoded 19710 frames, 329599908 bytes
+mpp  : encoded 19740 frames, 330112872 bytes
+detect: 6600 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 19770 frames, 330563685 bytes
+mpp  : encoded 19800 frames, 331082134 bytes
+mpp  : encoded 19830 frames, 331590927 bytes
+detect: 6630 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 19860 frames, 332130140 bytes
+mpp  : encoded 19890 frames, 332601341 bytes
+mpp  : encoded 19920 frames, 333149138 bytes
+detect: 6660 frames, boxes=0, infer=38.7 ms
+mpp  : encoded 19950 frames, 333545944 bytes
+mpp  : encoded 19980 frames, 334075162 bytes
+mpp  : encoded 20010 frames, 334747941 bytes
+detect: 6690 frames, boxes=0, infer=39.1 ms
+mpp  : encoded 20040 frames, 335172007 bytes
+mpp  : encoded 20070 frames, 335565835 bytes
+mpp  : encoded 20100 frames, 336101203 bytes
+detect: 6720 frames, boxes=0, infer=37.9 ms
+mpp  : encoded 20130 frames, 336635675 bytes
+mpp  : encoded 20160 frames, 337134852 bytes
+mpp  : encoded 20190 frames, 337604931 bytes
+detect: 6750 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 20220 frames, 338120200 bytes
+mpp  : encoded 20250 frames, 338633558 bytes
+mpp  : encoded 20280 frames, 339132246 bytes
+detect: 6780 frames, boxes=1, infer=39.8 ms
+mpp  : encoded 20310 frames, 339618556 bytes
+mpp  : encoded 20340 frames, 340117322 bytes
+mpp  : encoded 20370 frames, 340674715 bytes
+detect: 6810 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 20400 frames, 341161662 bytes
+mpp  : encoded 20430 frames, 341669732 bytes
+mpp  : encoded 20460 frames, 342184557 bytes
+detect: 6840 frames, boxes=1, infer=37.2 ms
+mpp  : encoded 20490 frames, 342690926 bytes
+mpp  : encoded 20520 frames, 343193177 bytes
+mpp  : encoded 20550 frames, 343697789 bytes
+detect: 6870 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 20580 frames, 344215734 bytes
+mpp  : encoded 20610 frames, 344752078 bytes
+mpp  : encoded 20640 frames, 345191205 bytes
+detect: 6900 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 20670 frames, 345697100 bytes
+mpp  : encoded 20700 frames, 346211748 bytes
+mpp  : encoded 20730 frames, 346717050 bytes
+detect: 6930 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 20760 frames, 347205985 bytes
+mpp  : encoded 20790 frames, 347771375 bytes
+mpp  : encoded 20820 frames, 348252231 bytes
+detect: 6960 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 20850 frames, 348734432 bytes
+mpp  : encoded 20880 frames, 349268601 bytes
+mpp  : encoded 20910 frames, 349703511 bytes
+detect: 6990 frames, boxes=1, infer=36.8 ms
+mpp  : encoded 20940 frames, 350239303 bytes
+mpp  : encoded 20970 frames, 350789117 bytes
+mpp  : encoded 21000 frames, 351217255 bytes
+detect: 7020 frames, boxes=1, infer=43.6 ms
+mpp  : encoded 21030 frames, 351741291 bytes
+mpp  : encoded 21060 frames, 352234807 bytes
+mpp  : encoded 21090 frames, 352745584 bytes
+detect: 7050 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 21120 frames, 353258375 bytes
+mpp  : encoded 21150 frames, 353791048 bytes
+mpp  : encoded 21180 frames, 354277737 bytes
+detect: 7080 frames, boxes=0, infer=37.3 ms
+mpp  : encoded 21210 frames, 354811172 bytes
+mpp  : encoded 21240 frames, 355281461 bytes
+mpp  : encoded 21270 frames, 355769589 bytes
+detect: 7110 frames, boxes=0, infer=37.3 ms
+mpp  : encoded 21300 frames, 356314981 bytes
+mpp  : encoded 21330 frames, 356829204 bytes
+mpp  : encoded 21360 frames, 357323118 bytes
+detect: 7140 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 21390 frames, 357824620 bytes
+mpp  : encoded 21420 frames, 358340823 bytes
+mpp  : encoded 21450 frames, 358843803 bytes
+detect: 7170 frames, boxes=0, infer=39.1 ms
+mpp  : encoded 21480 frames, 359365911 bytes
+mpp  : encoded 21510 frames, 359895141 bytes
+mpp  : encoded 21540 frames, 360351824 bytes
+detect: 7200 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 21570 frames, 360838939 bytes
+mpp  : encoded 21600 frames, 361385631 bytes
+mpp  : encoded 21630 frames, 361829492 bytes
+detect: 7230 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 21660 frames, 362327963 bytes
+mpp  : encoded 21690 frames, 362855377 bytes
+mpp  : encoded 21720 frames, 363319912 bytes
+detect: 7260 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 21750 frames, 363859252 bytes
+mpp  : encoded 21780 frames, 364338793 bytes
+detect: 7290 frames, boxes=0, infer=39.3 ms
+mpp  : encoded 21810 frames, 364850559 bytes
+mpp  : encoded 21840 frames, 365376117 bytes
+mpp  : encoded 21870 frames, 365878344 bytes
+detect: 7320 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 21900 frames, 366378089 bytes
+mpp  : encoded 21930 frames, 366972965 bytes
+mpp  : encoded 21960 frames, 367388746 bytes
+detect: 7350 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 21990 frames, 367869418 bytes
+mpp  : encoded 22020 frames, 368381407 bytes
+mpp  : encoded 22050 frames, 368895352 bytes
+detect: 7380 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 22080 frames, 369418561 bytes
+mpp  : encoded 22110 frames, 369867376 bytes
+mpp  : encoded 22140 frames, 370357930 bytes
+detect: 7410 frames, boxes=0, infer=36.6 ms
+mpp  : encoded 22170 frames, 370892906 bytes
+mpp  : encoded 22200 frames, 371366329 bytes
+mpp  : encoded 22230 frames, 371860837 bytes
+detect: 7440 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 22260 frames, 372343899 bytes
+mpp  : encoded 22290 frames, 372839734 bytes
+mpp  : encoded 22320 frames, 373362596 bytes
+detect: 7470 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 22350 frames, 373841856 bytes
+mpp  : encoded 22380 frames, 374357865 bytes
+mpp  : encoded 22410 frames, 374861065 bytes
+detect: 7500 frames, boxes=0, infer=39.3 ms
+mpp  : encoded 22440 frames, 375385240 bytes
+mpp  : encoded 22470 frames, 375888778 bytes
+mpp  : encoded 22500 frames, 376350619 bytes
+detect: 7530 frames, boxes=1, infer=39.6 ms
+mpp  : encoded 22530 frames, 376837143 bytes
+mpp  : encoded 22560 frames, 377342180 bytes
+mpp  : encoded 22590 frames, 377869911 bytes
+detect: 7560 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 22620 frames, 378363327 bytes
+mpp  : encoded 22650 frames, 378965415 bytes
+mpp  : encoded 22680 frames, 379331982 bytes
+detect: 7590 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 22710 frames, 379808680 bytes
+mpp  : encoded 22740 frames, 380352598 bytes
+mpp  : encoded 22770 frames, 380834493 bytes
+detect: 7620 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 22800 frames, 381326522 bytes
+mpp  : encoded 22830 frames, 381884868 bytes
+mpp  : encoded 22860 frames, 382332186 bytes
+detect: 7650 frames, boxes=0, infer=39.3 ms
+mpp  : encoded 22890 frames, 382912538 bytes
+mpp  : encoded 22920 frames, 383343814 bytes
+mpp  : encoded 22950 frames, 383835313 bytes
+detect: 7680 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 22980 frames, 384343265 bytes
+mpp  : encoded 23010 frames, 384880994 bytes
+mpp  : encoded 23040 frames, 385381732 bytes
+detect: 7710 frames, boxes=0, infer=38.7 ms
+mpp  : encoded 23070 frames, 385828750 bytes
+mpp  : encoded 23100 frames, 386366114 bytes
+mpp  : encoded 23130 frames, 386893567 bytes
+detect: 7740 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 23160 frames, 387386454 bytes
+mpp  : encoded 23190 frames, 387900338 bytes
+mpp  : encoded 23220 frames, 388390178 bytes
+detect: 7770 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 23250 frames, 388945394 bytes
+mpp  : encoded 23280 frames, 389465771 bytes
+mpp  : encoded 23310 frames, 389895738 bytes
+detect: 7800 frames, boxes=1, infer=41.0 ms
+mpp  : encoded 23340 frames, 390416342 bytes
+mpp  : encoded 23370 frames, 390940799 bytes
+mpp  : encoded 23400 frames, 391427004 bytes
+detect: 7830 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 23430 frames, 391925300 bytes
+mpp  : encoded 23460 frames, 392436557 bytes
+mpp  : encoded 23490 frames, 392942914 bytes
+detect: 7860 frames, boxes=0, infer=39.3 ms
+mpp  : encoded 23520 frames, 393442103 bytes
+mpp  : encoded 23550 frames, 393955489 bytes
+mpp  : encoded 23580 frames, 394472695 bytes
+detect: 7890 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 23610 frames, 394920640 bytes
+mpp  : encoded 23640 frames, 395444560 bytes
+mpp  : encoded 23670 frames, 395962418 bytes
+detect: 7920 frames, boxes=0, infer=39.2 ms
+mpp  : encoded 23700 frames, 396492362 bytes
+mpp  : encoded 23730 frames, 396962221 bytes
+mpp  : encoded 23760 frames, 397468848 bytes
+detect: 7950 frames, boxes=0, infer=37.2 ms
+mpp  : encoded 23790 frames, 397980777 bytes
+mpp  : encoded 23820 frames, 398493888 bytes
+mpp  : encoded 23850 frames, 398983811 bytes
+detect: 7980 frames, boxes=2, infer=36.9 ms
+mpp  : encoded 23880 frames, 399510414 bytes
+mpp  : encoded 23910 frames, 400017368 bytes
+mpp  : encoded 23940 frames, 400550008 bytes
+detect: 8010 frames, boxes=0, infer=36.6 ms
+mpp  : encoded 23970 frames, 400948013 bytes
+mpp  : encoded 24000 frames, 401490437 bytes
+mpp  : encoded 24030 frames, 402104633 bytes
+detect: 8040 frames, boxes=0, infer=39.4 ms
+mpp  : encoded 24060 frames, 402510713 bytes
+mpp  : encoded 24090 frames, 402939577 bytes
+mpp  : encoded 24120 frames, 403539477 bytes
+detect: 8070 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 24150 frames, 403996604 bytes
+mpp  : encoded 24180 frames, 404506184 bytes
+mpp  : encoded 24210 frames, 405050044 bytes
+detect: 8100 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 24240 frames, 405471852 bytes
+mpp  : encoded 24270 frames, 405969150 bytes
+mpp  : encoded 24300 frames, 406577750 bytes
+detect: 8130 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 24330 frames, 407083356 bytes
+mpp  : encoded 24360 frames, 407474580 bytes
+mpp  : encoded 24390 frames, 408018055 bytes
+detect: 8160 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 24420 frames, 408492524 bytes
+mpp  : encoded 24450 frames, 409021850 bytes
+mpp  : encoded 24480 frames, 409567525 bytes
+detect: 8190 frames, boxes=0, infer=37.3 ms
+mpp  : encoded 24510 frames, 410060451 bytes
+mpp  : encoded 24540 frames, 410556985 bytes
+mpp  : encoded 24570 frames, 411050738 bytes
+detect: 8220 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 24600 frames, 411534078 bytes
+mpp  : encoded 24630 frames, 412076182 bytes
+mpp  : encoded 24660 frames, 412574042 bytes
+detect: 8250 frames, boxes=0, infer=37.8 ms
+mpp  : encoded 24690 frames, 413018915 bytes
+mpp  : encoded 24720 frames, 413564247 bytes
+mpp  : encoded 24750 frames, 413992524 bytes
+detect: 8280 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 24780 frames, 414662444 bytes
+mpp  : encoded 24810 frames, 415024907 bytes
+mpp  : encoded 24840 frames, 415513158 bytes
+detect: 8310 frames, boxes=1, infer=41.0 ms
+mpp  : encoded 24870 frames, 416033717 bytes
+mpp  : encoded 24900 frames, 416575682 bytes
+mpp  : encoded 24930 frames, 417132969 bytes
+detect: 8340 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 24960 frames, 417471175 bytes
+mpp  : encoded 24990 frames, 418021402 bytes
+mpp  : encoded 25020 frames, 418549668 bytes
+detect: 8370 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 25050 frames, 419053661 bytes
+mpp  : encoded 25080 frames, 419595582 bytes
+mpp  : encoded 25110 frames, 420074486 bytes
+detect: 8400 frames, boxes=0, infer=36.7 ms
+mpp  : encoded 25140 frames, 420594942 bytes
+mpp  : encoded 25170 frames, 421106266 bytes
+mpp  : encoded 25200 frames, 421612671 bytes
+detect: 8430 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 25230 frames, 422077072 bytes
+mpp  : encoded 25260 frames, 422607760 bytes
+mpp  : encoded 25290 frames, 423134374 bytes
+detect: 8460 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 25320 frames, 423565794 bytes
+mpp  : encoded 25350 frames, 424047287 bytes
+mpp  : encoded 25380 frames, 424590562 bytes
+detect: 8490 frames, boxes=1, infer=36.6 ms
+mpp  : encoded 25410 frames, 425066585 bytes
+mpp  : encoded 25440 frames, 425561361 bytes
+mpp  : encoded 25470 frames, 426080481 bytes
+detect: 8520 frames, boxes=1, infer=39.5 ms
+mpp  : encoded 25500 frames, 426576497 bytes
+mpp  : encoded 25530 frames, 427060737 bytes
+mpp  : encoded 25560 frames, 427590781 bytes
+detect: 8550 frames, boxes=0, infer=37.9 ms
+mpp  : encoded 25590 frames, 428137101 bytes
+mpp  : encoded 25620 frames, 428533272 bytes
+mpp  : encoded 25650 frames, 429018298 bytes
+detect: 8580 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 25680 frames, 429574896 bytes
+mpp  : encoded 25710 frames, 430078214 bytes
+mpp  : encoded 25740 frames, 430552376 bytes
+detect: 8610 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 25770 frames, 431085796 bytes
+mpp  : encoded 25800 frames, 431614972 bytes
+mpp  : encoded 25830 frames, 432117369 bytes
+detect: 8640 frames, boxes=0, infer=38.9 ms
+mpp  : encoded 25860 frames, 432592460 bytes
+mpp  : encoded 25890 frames, 433088393 bytes
+mpp  : encoded 25920 frames, 433621287 bytes
+detect: 8670 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 25950 frames, 434158087 bytes
+mpp  : encoded 25980 frames, 434595007 bytes
+mpp  : encoded 26010 frames, 435084035 bytes
+detect: 8700 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 26040 frames, 435562020 bytes
+mpp  : encoded 26070 frames, 436115474 bytes
+mpp  : encoded 26100 frames, 436644616 bytes
+detect: 8730 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 26130 frames, 437095419 bytes
+mpp  : encoded 26160 frames, 437673694 bytes
+mpp  : encoded 26190 frames, 438155906 bytes
+detect: 8760 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 26220 frames, 438682961 bytes
+mpp  : encoded 26250 frames, 439081569 bytes
+mpp  : encoded 26280 frames, 439601213 bytes
+detect: 8790 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 26310 frames, 440041965 bytes
+mpp  : encoded 26340 frames, 440631382 bytes
+mpp  : encoded 26370 frames, 441105128 bytes
+detect: 8820 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 26400 frames, 441729898 bytes
+mpp  : encoded 26430 frames, 442209646 bytes
+mpp  : encoded 26460 frames, 442657610 bytes
+detect: 8850 frames, boxes=0, infer=38.4 ms
+mpp  : encoded 26490 frames, 443136127 bytes
+mpp  : encoded 26520 frames, 443641022 bytes
+mpp  : encoded 26550 frames, 444182120 bytes
+detect: 8880 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 26580 frames, 444683022 bytes
+mpp  : encoded 26610 frames, 445185661 bytes
+mpp  : encoded 26640 frames, 445663009 bytes
+detect: 8910 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 26670 frames, 446134273 bytes
+mpp  : encoded 26700 frames, 446669844 bytes
+mpp  : encoded 26730 frames, 447194783 bytes
+detect: 8940 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 26760 frames, 447594461 bytes
+mpp  : encoded 26790 frames, 448090047 bytes
+mpp  : encoded 26820 frames, 448623469 bytes
+detect: 8970 frames, boxes=0, infer=37.0 ms
+mpp  : encoded 26850 frames, 449135301 bytes
+mpp  : encoded 26880 frames, 449637663 bytes
+mpp  : encoded 26910 frames, 450242821 bytes
+detect: 9000 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 26940 frames, 450723045 bytes
+mpp  : encoded 26970 frames, 451177319 bytes
+mpp  : encoded 27000 frames, 451691590 bytes
+detect: 9030 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 27030 frames, 452224203 bytes
+mpp  : encoded 27060 frames, 452700573 bytes
+mpp  : encoded 27090 frames, 453222118 bytes
+detect: 9060 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 27120 frames, 453672445 bytes
+mpp  : encoded 27150 frames, 454143148 bytes
+mpp  : encoded 27180 frames, 454615799 bytes
+detect: 9090 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 27210 frames, 455172824 bytes
+mpp  : encoded 27240 frames, 455678170 bytes
+mpp  : encoded 27270 frames, 456169799 bytes
+detect: 9120 frames, boxes=0, infer=37.8 ms
+mpp  : encoded 27300 frames, 456698056 bytes
+mpp  : encoded 27330 frames, 457202810 bytes
+mpp  : encoded 27360 frames, 457607300 bytes
+detect: 9150 frames, boxes=0, infer=39.5 ms
+mpp  : encoded 27390 frames, 458163447 bytes
+mpp  : encoded 27420 frames, 458652937 bytes
+mpp  : encoded 27450 frames, 459183461 bytes
+detect: 9180 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 27480 frames, 459672774 bytes
+mpp  : encoded 27510 frames, 460188230 bytes
+mpp  : encoded 27540 frames, 460695401 bytes
+detect: 9210 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 27570 frames, 461212552 bytes
+mpp  : encoded 27600 frames, 461728666 bytes
+mpp  : encoded 27630 frames, 462237599 bytes
+detect: 9240 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 27660 frames, 462737119 bytes
+mpp  : encoded 27690 frames, 463299252 bytes
+mpp  : encoded 27720 frames, 463756776 bytes
+detect: 9270 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 27750 frames, 464182393 bytes
+mpp  : encoded 27780 frames, 464762203 bytes
+mpp  : encoded 27810 frames, 465272508 bytes
+detect: 9300 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 27840 frames, 465718777 bytes
+mpp  : encoded 27870 frames, 466220912 bytes
+mpp  : encoded 27900 frames, 466777742 bytes
+detect: 9330 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 27930 frames, 467238220 bytes
+mpp  : encoded 27960 frames, 467796905 bytes
+mpp  : encoded 27990 frames, 468315480 bytes
+detect: 9360 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 28020 frames, 468753369 bytes
+mpp  : encoded 28050 frames, 469256210 bytes
+mpp  : encoded 28080 frames, 469747347 bytes
+detect: 9390 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 28110 frames, 470254946 bytes
+mpp  : encoded 28140 frames, 470836595 bytes
+mpp  : encoded 28170 frames, 471314593 bytes
+detect: 9420 frames, boxes=2, infer=39.0 ms
+mpp  : encoded 28200 frames, 471808888 bytes
+mpp  : encoded 28230 frames, 472269504 bytes
+mpp  : encoded 28260 frames, 472793688 bytes
+detect: 9450 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 28290 frames, 473300562 bytes
+mpp  : encoded 28320 frames, 473829369 bytes
+mpp  : encoded 28350 frames, 474330657 bytes
+detect: 9480 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 28380 frames, 474847863 bytes
+mpp  : encoded 28410 frames, 475330538 bytes
+mpp  : encoded 28440 frames, 475838827 bytes
+detect: 9510 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 28470 frames, 476356996 bytes
+mpp  : encoded 28500 frames, 476885396 bytes
+mpp  : encoded 28530 frames, 477499611 bytes
+detect: 9540 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 28560 frames, 477857661 bytes
+mpp  : encoded 28590 frames, 478395984 bytes
+mpp  : encoded 28620 frames, 478890832 bytes
+detect: 9570 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 28650 frames, 479427386 bytes
+mpp  : encoded 28680 frames, 479859982 bytes
+mpp  : encoded 28710 frames, 480345814 bytes
+detect: 9600 frames, boxes=2, infer=38.5 ms
+mpp  : encoded 28740 frames, 480869987 bytes
+mpp  : encoded 28770 frames, 481404902 bytes
+mpp  : encoded 28800 frames, 481934158 bytes
+detect: 9630 frames, boxes=2, infer=39.4 ms
+mpp  : encoded 28830 frames, 482430851 bytes
+mpp  : encoded 28860 frames, 482961248 bytes
+mpp  : encoded 28890 frames, 483367861 bytes
+detect: 9660 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 28920 frames, 483901972 bytes
+mpp  : encoded 28950 frames, 484421744 bytes
+mpp  : encoded 28980 frames, 484943307 bytes
+detect: 9690 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 29010 frames, 485429708 bytes
+mpp  : encoded 29040 frames, 485922305 bytes
+mpp  : encoded 29070 frames, 486438220 bytes
+detect: 9720 frames, boxes=0, infer=38.4 ms
+mpp  : encoded 29100 frames, 486956620 bytes
+mpp  : encoded 29130 frames, 487466790 bytes
+mpp  : encoded 29160 frames, 488092306 bytes
+detect: 9750 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 29190 frames, 488437971 bytes
+mpp  : encoded 29220 frames, 488934143 bytes
+mpp  : encoded 29250 frames, 489481401 bytes
+detect: 9780 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 29280 frames, 489986591 bytes
+mpp  : encoded 29310 frames, 490555316 bytes
+mpp  : encoded 29340 frames, 491019953 bytes
+detect: 9810 frames, boxes=2, infer=36.7 ms
+mpp  : encoded 29370 frames, 491474810 bytes
+mpp  : encoded 29400 frames, 491966454 bytes
+mpp  : encoded 29430 frames, 492482357 bytes
+detect: 9840 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 29460 frames, 492972205 bytes
+mpp  : encoded 29490 frames, 493495098 bytes
+mpp  : encoded 29520 frames, 494037782 bytes
+detect: 9870 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 29550 frames, 494451728 bytes
+mpp  : encoded 29580 frames, 494941221 bytes
+mpp  : encoded 29610 frames, 495473424 bytes
+detect: 9900 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 29640 frames, 495985961 bytes
+mpp  : encoded 29670 frames, 496490745 bytes
+mpp  : encoded 29700 frames, 497008589 bytes
+detect: 9930 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 29730 frames, 497575929 bytes
+mpp  : encoded 29760 frames, 498017164 bytes
+mpp  : encoded 29790 frames, 498528648 bytes
+detect: 9960 frames, boxes=1, infer=37.0 ms
+mpp  : encoded 29820 frames, 499005625 bytes
+mpp  : encoded 29850 frames, 499562165 bytes
+mpp  : encoded 29880 frames, 500060248 bytes
+detect: 9990 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 29910 frames, 500493220 bytes
+mpp  : encoded 29940 frames, 501009319 bytes
+mpp  : encoded 29970 frames, 501530934 bytes
+detect: 10020 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 30000 frames, 502013709 bytes
+mpp  : encoded 30030 frames, 502505606 bytes
+mpp  : encoded 30060 frames, 503013752 bytes
+detect: 10050 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 30090 frames, 503536319 bytes
+mpp  : encoded 30120 frames, 504004205 bytes
+mpp  : encoded 30150 frames, 504541796 bytes
+detect: 10080 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 30180 frames, 505044699 bytes
+mpp  : encoded 30210 frames, 505560199 bytes
+mpp  : encoded 30240 frames, 506129831 bytes
+detect: 10110 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 30270 frames, 506628575 bytes
+mpp  : encoded 30300 frames, 507065752 bytes
+mpp  : encoded 30330 frames, 507587925 bytes
+detect: 10140 frames, boxes=2, infer=39.7 ms
+mpp  : encoded 30360 frames, 508078081 bytes
+mpp  : encoded 30390 frames, 508536169 bytes
+mpp  : encoded 30420 frames, 509065329 bytes
+detect: 10170 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 30450 frames, 509563090 bytes
+mpp  : encoded 30480 frames, 510123652 bytes
+mpp  : encoded 30510 frames, 510524346 bytes
+detect: 10200 frames, boxes=1, infer=39.3 ms
+mpp  : encoded 30540 frames, 511140191 bytes
+mpp  : encoded 30570 frames, 511574675 bytes
+mpp  : encoded 30600 frames, 512044863 bytes
+detect: 10230 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 30630 frames, 512518218 bytes
+mpp  : encoded 30660 frames, 513047483 bytes
+mpp  : encoded 30690 frames, 513598889 bytes
+detect: 10260 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 30720 frames, 514152108 bytes
+mpp  : encoded 30750 frames, 514585360 bytes
+mpp  : encoded 30780 frames, 515014008 bytes
+detect: 10290 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 30810 frames, 515561512 bytes
+mpp  : encoded 30840 frames, 516069397 bytes
+mpp  : encoded 30870 frames, 516563266 bytes
+detect: 10320 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 30900 frames, 517065443 bytes
+mpp  : encoded 30930 frames, 517608125 bytes
+mpp  : encoded 30960 frames, 518034725 bytes
+detect: 10350 frames, boxes=3, infer=38.9 ms
+mpp  : encoded 30990 frames, 518576425 bytes
+mpp  : encoded 31020 frames, 519152801 bytes
+mpp  : encoded 31050 frames, 519584584 bytes
+detect: 10380 frames, boxes=1, infer=36.6 ms
+mpp  : encoded 31080 frames, 520104548 bytes
+mpp  : encoded 31110 frames, 520659379 bytes
+mpp  : encoded 31140 frames, 521107265 bytes
+detect: 10410 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 31170 frames, 521627528 bytes
+mpp  : encoded 31200 frames, 522137539 bytes
+mpp  : encoded 31230 frames, 522649525 bytes
+detect: 10440 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 31260 frames, 523143310 bytes
+mpp  : encoded 31290 frames, 523663571 bytes
+mpp  : encoded 31320 frames, 524172847 bytes
+detect: 10470 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 31350 frames, 524681163 bytes
+mpp  : encoded 31380 frames, 525160670 bytes
+mpp  : encoded 31410 frames, 525672759 bytes
+detect: 10500 frames, boxes=2, infer=37.1 ms
+mpp  : encoded 31440 frames, 526225275 bytes
+mpp  : encoded 31470 frames, 526723391 bytes
+mpp  : encoded 31500 frames, 527164589 bytes
+detect: 10530 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 31530 frames, 527802059 bytes
+mpp  : encoded 31560 frames, 528158725 bytes
+mpp  : encoded 31590 frames, 528647549 bytes
+detect: 10560 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 31620 frames, 529142774 bytes
+mpp  : encoded 31650 frames, 529692920 bytes
+mpp  : encoded 31680 frames, 530196839 bytes
+detect: 10590 frames, boxes=3, infer=39.2 ms
+mpp  : encoded 31710 frames, 530700340 bytes
+mpp  : encoded 31740 frames, 531266749 bytes
+mpp  : encoded 31770 frames, 531724366 bytes
+detect: 10620 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 31800 frames, 532251838 bytes
+mpp  : encoded 31830 frames, 532726783 bytes
+mpp  : encoded 31860 frames, 533228814 bytes
+detect: 10650 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 31890 frames, 533733186 bytes
+mpp  : encoded 31920 frames, 534238330 bytes
+mpp  : encoded 31950 frames, 534763738 bytes
+detect: 10680 frames, boxes=3, infer=38.5 ms
+mpp  : encoded 31980 frames, 535242036 bytes
+mpp  : encoded 32010 frames, 535728961 bytes
+mpp  : encoded 32040 frames, 536216524 bytes
+detect: 10710 frames, boxes=1, infer=40.3 ms
+mpp  : encoded 32070 frames, 536754394 bytes
+mpp  : encoded 32100 frames, 537236151 bytes
+mpp  : encoded 32130 frames, 537748426 bytes
+detect: 10740 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 32160 frames, 538213547 bytes
+mpp  : encoded 32190 frames, 538728896 bytes
+mpp  : encoded 32220 frames, 539311438 bytes
+detect: 10770 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 32250 frames, 539757362 bytes
+mpp  : encoded 32280 frames, 540201317 bytes
+mpp  : encoded 32310 frames, 540735280 bytes
+detect: 10800 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 32340 frames, 541264550 bytes
+mpp  : encoded 32370 frames, 541747756 bytes
+mpp  : encoded 32400 frames, 542229764 bytes
+detect: 10830 frames, boxes=3, infer=38.8 ms
+mpp  : encoded 32430 frames, 542732710 bytes
+mpp  : encoded 32460 frames, 543286376 bytes
+mpp  : encoded 32490 frames, 543785563 bytes
+detect: 10860 frames, boxes=4, infer=39.8 ms
+mpp  : encoded 32520 frames, 544290512 bytes
+mpp  : encoded 32550 frames, 544749111 bytes
+mpp  : encoded 32580 frames, 545287292 bytes
+detect: 10890 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 32610 frames, 545765080 bytes
+mpp  : encoded 32640 frames, 546279802 bytes
+mpp  : encoded 32670 frames, 546778303 bytes
+detect: 10920 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 32700 frames, 547319031 bytes
+mpp  : encoded 32730 frames, 547780875 bytes
+mpp  : encoded 32760 frames, 548276095 bytes
+detect: 10950 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 32790 frames, 548867216 bytes
+mpp  : encoded 32820 frames, 549290072 bytes
+detect: 10980 frames, boxes=3, infer=39.9 ms
+mpp  : encoded 32850 frames, 549804710 bytes
+mpp  : encoded 32880 frames, 550296253 bytes
+mpp  : encoded 32910 frames, 550828043 bytes
+detect: 11010 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 32940 frames, 551343432 bytes
+mpp  : encoded 32970 frames, 551936260 bytes
+mpp  : encoded 33000 frames, 552370676 bytes
+detect: 11040 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 33030 frames, 552849228 bytes
+mpp  : encoded 33060 frames, 553376652 bytes
+mpp  : encoded 33090 frames, 553883685 bytes
+detect: 11070 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 33120 frames, 554352718 bytes
+mpp  : encoded 33150 frames, 554853173 bytes
+mpp  : encoded 33180 frames, 555325849 bytes
+detect: 11100 frames, boxes=3, infer=38.7 ms
+mpp  : encoded 33210 frames, 555860865 bytes
+mpp  : encoded 33240 frames, 556424483 bytes
+mpp  : encoded 33270 frames, 556893347 bytes
+detect: 11130 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 33300 frames, 557371693 bytes
+mpp  : encoded 33330 frames, 557909379 bytes
+mpp  : encoded 33360 frames, 558449911 bytes
+detect: 11160 frames, boxes=2, infer=37.7 ms
+mpp  : encoded 33390 frames, 558889388 bytes
+mpp  : encoded 33420 frames, 559370127 bytes
+mpp  : encoded 33450 frames, 559891235 bytes
+detect: 11190 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 33480 frames, 560393843 bytes
+mpp  : encoded 33510 frames, 560908868 bytes
+mpp  : encoded 33540 frames, 561383859 bytes
+detect: 11220 frames, boxes=3, infer=36.7 ms
+mpp  : encoded 33570 frames, 561859876 bytes
+mpp  : encoded 33600 frames, 562364965 bytes
+mpp  : encoded 33630 frames, 562871402 bytes
+detect: 11250 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 33660 frames, 563417979 bytes
+mpp  : encoded 33690 frames, 563927070 bytes
+mpp  : encoded 33720 frames, 564437891 bytes
+detect: 11280 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 33750 frames, 564980489 bytes
+mpp  : encoded 33780 frames, 565520990 bytes
+mpp  : encoded 33810 frames, 566022186 bytes
+detect: 11310 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 33840 frames, 566489018 bytes
+mpp  : encoded 33870 frames, 566974777 bytes
+mpp  : encoded 33900 frames, 567436522 bytes
+detect: 11340 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 33930 frames, 567905214 bytes
+mpp  : encoded 33960 frames, 568428068 bytes
+mpp  : encoded 33990 frames, 568933496 bytes
+detect: 11370 frames, boxes=3, infer=37.2 ms
+mpp  : encoded 34020 frames, 569431083 bytes
+mpp  : encoded 34050 frames, 569982417 bytes
+mpp  : encoded 34080 frames, 570427428 bytes
+detect: 11400 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 34110 frames, 570941472 bytes
+mpp  : encoded 34140 frames, 571428727 bytes
+mpp  : encoded 34170 frames, 572008245 bytes
+detect: 11430 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 34200 frames, 572438273 bytes
+mpp  : encoded 34230 frames, 572937973 bytes
+mpp  : encoded 34260 frames, 573481742 bytes
+detect: 11460 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 34290 frames, 573921117 bytes
+mpp  : encoded 34320 frames, 574439055 bytes
+mpp  : encoded 34350 frames, 574926807 bytes
+detect: 11490 frames, boxes=2, infer=37.7 ms
+mpp  : encoded 34380 frames, 575460484 bytes
+mpp  : encoded 34410 frames, 576005120 bytes
+mpp  : encoded 34440 frames, 576523613 bytes
+detect: 11520 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 34470 frames, 576958186 bytes
+mpp  : encoded 34500 frames, 577421600 bytes
+mpp  : encoded 34530 frames, 577979655 bytes
+detect: 11550 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 34560 frames, 578478726 bytes
+mpp  : encoded 34590 frames, 579009107 bytes
+mpp  : encoded 34620 frames, 579483689 bytes
+detect: 11580 frames, boxes=2, infer=40.1 ms
+mpp  : encoded 34650 frames, 579974086 bytes
+mpp  : encoded 34680 frames, 580563587 bytes
+mpp  : encoded 34710 frames, 581049748 bytes
+detect: 11610 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 34740 frames, 581532785 bytes
+mpp  : encoded 34770 frames, 581966395 bytes
+mpp  : encoded 34800 frames, 582547087 bytes
+detect: 11640 frames, boxes=1, infer=36.9 ms
+mpp  : encoded 34830 frames, 583010866 bytes
+mpp  : encoded 34860 frames, 583484319 bytes
+mpp  : encoded 34890 frames, 584011130 bytes
+detect: 11670 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 34920 frames, 584543585 bytes
+mpp  : encoded 34950 frames, 585067726 bytes
+mpp  : encoded 34980 frames, 585533033 bytes
+detect: 11700 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 35010 frames, 586031674 bytes
+mpp  : encoded 35040 frames, 586566353 bytes
+mpp  : encoded 35070 frames, 587067873 bytes
+detect: 11730 frames, boxes=2, infer=41.4 ms
+mpp  : encoded 35100 frames, 587524915 bytes
+mpp  : encoded 35130 frames, 588010955 bytes
+mpp  : encoded 35160 frames, 588505841 bytes
+detect: 11760 frames, boxes=1, infer=37.7 ms
+mpp  : encoded 35190 frames, 589018749 bytes
+mpp  : encoded 35220 frames, 589531858 bytes
+mpp  : encoded 35250 frames, 590034293 bytes
+detect: 11790 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 35280 frames, 590595411 bytes
+mpp  : encoded 35310 frames, 591125559 bytes
+mpp  : encoded 35340 frames, 591579797 bytes
+detect: 11820 frames, boxes=4, infer=39.1 ms
+mpp  : encoded 35370 frames, 592018925 bytes
+mpp  : encoded 35400 frames, 592552759 bytes
+mpp  : encoded 35430 frames, 593136156 bytes
+detect: 11850 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 35460 frames, 593633232 bytes
+mpp  : encoded 35490 frames, 594036911 bytes
+mpp  : encoded 35520 frames, 594538520 bytes
+detect: 11880 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 35550 frames, 595095143 bytes
+mpp  : encoded 35580 frames, 595570346 bytes
+mpp  : encoded 35610 frames, 596085714 bytes
+detect: 11910 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 35640 frames, 596541171 bytes
+mpp  : encoded 35670 frames, 597070641 bytes
+mpp  : encoded 35700 frames, 597572667 bytes
+detect: 11940 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 35730 frames, 598075699 bytes
+mpp  : encoded 35760 frames, 598573281 bytes
+mpp  : encoded 35790 frames, 599118396 bytes
+detect: 11970 frames, boxes=1, infer=39.0 ms
+mpp  : encoded 35820 frames, 599614988 bytes
+mpp  : encoded 35850 frames, 600157645 bytes
+mpp  : encoded 35880 frames, 600642781 bytes
+detect: 12000 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 35910 frames, 601160695 bytes
+mpp  : encoded 35940 frames, 601635233 bytes
+mpp  : encoded 35970 frames, 602106266 bytes
+detect: 12030 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 36000 frames, 602583989 bytes
+mpp  : encoded 36030 frames, 603094316 bytes
+mpp  : encoded 36060 frames, 603638319 bytes
+detect: 12060 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 36090 frames, 604131461 bytes
+mpp  : encoded 36120 frames, 604593570 bytes
+mpp  : encoded 36150 frames, 605103159 bytes
+detect: 12090 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 36180 frames, 605695161 bytes
+mpp  : encoded 36210 frames, 606173987 bytes
+mpp  : encoded 36240 frames, 606631155 bytes
+detect: 12120 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 36270 frames, 607177291 bytes
+mpp  : encoded 36300 frames, 607653101 bytes
+mpp  : encoded 36330 frames, 608127797 bytes
+detect: 12150 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 36360 frames, 608677642 bytes
+mpp  : encoded 36390 frames, 609146962 bytes
+mpp  : encoded 36420 frames, 609649584 bytes
+detect: 12180 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 36450 frames, 610158645 bytes
+mpp  : encoded 36480 frames, 610640709 bytes
+mpp  : encoded 36510 frames, 611179523 bytes
+detect: 12210 frames, boxes=3, infer=36.7 ms
+mpp  : encoded 36540 frames, 611638199 bytes
+mpp  : encoded 36570 frames, 612145411 bytes
+mpp  : encoded 36600 frames, 612613963 bytes
+detect: 12240 frames, boxes=1, infer=38.7 ms
+mpp  : encoded 36630 frames, 613211353 bytes
+mpp  : encoded 36660 frames, 613624917 bytes
+mpp  : encoded 36690 frames, 614180758 bytes
+detect: 12270 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 36720 frames, 614701917 bytes
+mpp  : encoded 36750 frames, 615105692 bytes
+mpp  : encoded 36780 frames, 615610542 bytes
+detect: 12300 frames, boxes=3, infer=39.3 ms
+mpp  : encoded 36810 frames, 616155448 bytes
+mpp  : encoded 36840 frames, 616630867 bytes
+mpp  : encoded 36870 frames, 617156938 bytes
+detect: 12330 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 36900 frames, 617634328 bytes
+mpp  : encoded 36930 frames, 618150540 bytes
+mpp  : encoded 36960 frames, 618665098 bytes
+detect: 12360 frames, boxes=3, infer=37.3 ms
+mpp  : encoded 36990 frames, 619163369 bytes
+mpp  : encoded 37020 frames, 619666471 bytes
+mpp  : encoded 37050 frames, 620155572 bytes
+detect: 12390 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 37080 frames, 620653296 bytes
+mpp  : encoded 37110 frames, 621166194 bytes
+mpp  : encoded 37140 frames, 621640254 bytes
+detect: 12420 frames, boxes=2, infer=38.7 ms
+mpp  : encoded 37170 frames, 622157077 bytes
+mpp  : encoded 37200 frames, 622685652 bytes
+mpp  : encoded 37230 frames, 623175956 bytes
+detect: 12450 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 37260 frames, 623729841 bytes
+mpp  : encoded 37290 frames, 624210712 bytes
+mpp  : encoded 37320 frames, 624681082 bytes
+detect: 12480 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 37350 frames, 625198254 bytes
+mpp  : encoded 37380 frames, 625724946 bytes
+mpp  : encoded 37410 frames, 626220916 bytes
+detect: 12510 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 37440 frames, 626688083 bytes
+mpp  : encoded 37470 frames, 627164980 bytes
+mpp  : encoded 37500 frames, 627682299 bytes
+detect: 12540 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 37530 frames, 628234187 bytes
+mpp  : encoded 37560 frames, 628679922 bytes
+mpp  : encoded 37590 frames, 629205698 bytes
+detect: 12570 frames, boxes=3, infer=39.4 ms
+mpp  : encoded 37620 frames, 629695754 bytes
+mpp  : encoded 37650 frames, 630273261 bytes
+mpp  : encoded 37680 frames, 630712559 bytes
+detect: 12600 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 37710 frames, 631206995 bytes
+mpp  : encoded 37740 frames, 631754714 bytes
+mpp  : encoded 37770 frames, 632295253 bytes
+detect: 12630 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 37800 frames, 632715708 bytes
+mpp  : encoded 37830 frames, 633202509 bytes
+mpp  : encoded 37860 frames, 633717277 bytes
+detect: 12660 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 37890 frames, 634242457 bytes
+mpp  : encoded 37920 frames, 634747421 bytes
+mpp  : encoded 37950 frames, 635232450 bytes
+detect: 12690 frames, boxes=2, infer=39.8 ms
+mpp  : encoded 37980 frames, 635748461 bytes
+mpp  : encoded 38010 frames, 636264979 bytes
+mpp  : encoded 38040 frames, 636811605 bytes
+detect: 12720 frames, boxes=4, infer=38.1 ms
+mpp  : encoded 38070 frames, 637263793 bytes
+mpp  : encoded 38100 frames, 637768408 bytes
+mpp  : encoded 38130 frames, 638262840 bytes
+detect: 12750 frames, boxes=4, infer=37.4 ms
+mpp  : encoded 38160 frames, 638757274 bytes
+mpp  : encoded 38190 frames, 639310744 bytes
+mpp  : encoded 38220 frames, 639808031 bytes
+detect: 12780 frames, boxes=4, infer=36.5 ms
+mpp  : encoded 38250 frames, 640291134 bytes
+mpp  : encoded 38280 frames, 640742675 bytes
+mpp  : encoded 38310 frames, 641235743 bytes
+detect: 12810 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 38340 frames, 641791927 bytes
+mpp  : encoded 38370 frames, 642243526 bytes
+mpp  : encoded 38400 frames, 642719725 bytes
+detect: 12840 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 38430 frames, 643306285 bytes
+mpp  : encoded 38460 frames, 643727955 bytes
+mpp  : encoded 38490 frames, 644254139 bytes
+detect: 12870 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 38520 frames, 644806726 bytes
+mpp  : encoded 38550 frames, 645235408 bytes
+mpp  : encoded 38580 frames, 645718299 bytes
+detect: 12900 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 38610 frames, 646254208 bytes
+mpp  : encoded 38640 frames, 646726925 bytes
+mpp  : encoded 38670 frames, 647246473 bytes
+detect: 12930 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 38700 frames, 647799653 bytes
+mpp  : encoded 38730 frames, 648236575 bytes
+mpp  : encoded 38760 frames, 648735726 bytes
+detect: 12960 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 38790 frames, 649256836 bytes
+mpp  : encoded 38820 frames, 649776299 bytes
+mpp  : encoded 38850 frames, 650281462 bytes
+detect: 12990 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 38880 frames, 650785048 bytes
+mpp  : encoded 38910 frames, 651367154 bytes
+mpp  : encoded 38940 frames, 651807552 bytes
+detect: 13020 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 38970 frames, 652258348 bytes
+mpp  : encoded 39000 frames, 652770470 bytes
+mpp  : encoded 39030 frames, 653365868 bytes
+detect: 13050 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 39060 frames, 653888673 bytes
+mpp  : encoded 39090 frames, 654279046 bytes
+mpp  : encoded 39120 frames, 654759797 bytes
+detect: 13080 frames, boxes=3, infer=37.2 ms
+mpp  : encoded 39150 frames, 655349094 bytes
+mpp  : encoded 39180 frames, 655811412 bytes
+mpp  : encoded 39210 frames, 656304760 bytes
+detect: 13110 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 39240 frames, 656820033 bytes
+mpp  : encoded 39270 frames, 657328745 bytes
+mpp  : encoded 39300 frames, 657823688 bytes
+detect: 13140 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 39330 frames, 658421746 bytes
+mpp  : encoded 39360 frames, 658797017 bytes
+mpp  : encoded 39390 frames, 659299028 bytes
+detect: 13170 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 39420 frames, 659878625 bytes
+mpp  : encoded 39450 frames, 660339551 bytes
+mpp  : encoded 39480 frames, 660802485 bytes
+detect: 13200 frames, boxes=3, infer=36.4 ms
+mpp  : encoded 39510 frames, 661281298 bytes
+mpp  : encoded 39540 frames, 661735446 bytes
+mpp  : encoded 39570 frames, 662241715 bytes
+detect: 13230 frames, boxes=3, infer=37.3 ms
+mpp  : encoded 39600 frames, 662734336 bytes
+mpp  : encoded 39630 frames, 663249491 bytes
+mpp  : encoded 39660 frames, 663779936 bytes
+detect: 13260 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 39690 frames, 664267750 bytes
+mpp  : encoded 39720 frames, 664770078 bytes
+mpp  : encoded 39750 frames, 665269969 bytes
+detect: 13290 frames, boxes=3, infer=38.7 ms
+mpp  : encoded 39780 frames, 665774478 bytes
+mpp  : encoded 39810 frames, 666283958 bytes
+mpp  : encoded 39840 frames, 666766468 bytes
+detect: 13320 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 39870 frames, 667291533 bytes
+mpp  : encoded 39900 frames, 667793777 bytes
+mpp  : encoded 39930 frames, 668322095 bytes
+detect: 13350 frames, boxes=3, infer=36.9 ms
+mpp  : encoded 39960 frames, 668804091 bytes
+mpp  : encoded 39990 frames, 669276914 bytes
+mpp  : encoded 40020 frames, 669782204 bytes
+detect: 13380 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 40050 frames, 670274978 bytes
+mpp  : encoded 40080 frames, 670855626 bytes
+mpp  : encoded 40110 frames, 671276798 bytes
+detect: 13410 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 40140 frames, 671782255 bytes
+mpp  : encoded 40170 frames, 672333925 bytes
+mpp  : encoded 40200 frames, 672752153 bytes
+detect: 13440 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 40230 frames, 673278800 bytes
+mpp  : encoded 40260 frames, 673821450 bytes
+mpp  : encoded 40290 frames, 674316329 bytes
+detect: 13470 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 40320 frames, 674814602 bytes
+mpp  : encoded 40350 frames, 675307752 bytes
+mpp  : encoded 40380 frames, 675830752 bytes
+detect: 13500 frames, boxes=3, infer=37.2 ms
+mpp  : encoded 40410 frames, 676342121 bytes
+mpp  : encoded 40440 frames, 676849939 bytes
+mpp  : encoded 40470 frames, 677340299 bytes
+detect: 13530 frames, boxes=2, infer=38.7 ms
+mpp  : encoded 40500 frames, 677868775 bytes
+mpp  : encoded 40530 frames, 678347450 bytes
+mpp  : encoded 40560 frames, 678899669 bytes
+detect: 13560 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 40590 frames, 679363474 bytes
+mpp  : encoded 40620 frames, 679826481 bytes
+mpp  : encoded 40650 frames, 680379857 bytes
+detect: 13590 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 40680 frames, 680783858 bytes
+mpp  : encoded 40710 frames, 681313722 bytes
+mpp  : encoded 40740 frames, 681861227 bytes
+detect: 13620 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 40770 frames, 682359266 bytes
+mpp  : encoded 40800 frames, 682859497 bytes
+mpp  : encoded 40830 frames, 683336251 bytes
+detect: 13650 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 40860 frames, 683874061 bytes
+mpp  : encoded 40890 frames, 684368870 bytes
+mpp  : encoded 40920 frames, 684869802 bytes
+detect: 13680 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 40950 frames, 685390542 bytes
+mpp  : encoded 40980 frames, 685902431 bytes
+mpp  : encoded 41010 frames, 686426339 bytes
+detect: 13710 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 41040 frames, 686940453 bytes
+mpp  : encoded 41070 frames, 687414008 bytes
+mpp  : encoded 41100 frames, 687953137 bytes
+detect: 13740 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 41130 frames, 688400915 bytes
+mpp  : encoded 41160 frames, 688896490 bytes
+mpp  : encoded 41190 frames, 689486124 bytes
+detect: 13770 frames, boxes=1, infer=36.4 ms
+mpp  : encoded 41220 frames, 689884467 bytes
+mpp  : encoded 41250 frames, 690428461 bytes
+mpp  : encoded 41280 frames, 690953730 bytes
+detect: 13800 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 41310 frames, 691445204 bytes
+mpp  : encoded 41340 frames, 691966627 bytes
+mpp  : encoded 41370 frames, 692489857 bytes
+detect: 13830 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 41400 frames, 692977253 bytes
+mpp  : encoded 41430 frames, 693472239 bytes
+mpp  : encoded 41460 frames, 693980302 bytes
+detect: 13860 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 41490 frames, 694498965 bytes
+mpp  : encoded 41520 frames, 695015581 bytes
+mpp  : encoded 41550 frames, 695527270 bytes
+detect: 13890 frames, boxes=1, infer=38.4 ms
+mpp  : encoded 41580 frames, 695994781 bytes
+mpp  : encoded 41610 frames, 696510321 bytes
+mpp  : encoded 41640 frames, 697033170 bytes
+detect: 13920 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 41670 frames, 697504339 bytes
+mpp  : encoded 41700 frames, 698038995 bytes
+mpp  : encoded 41730 frames, 698483303 bytes
+detect: 13950 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 41760 frames, 699010675 bytes
+mpp  : encoded 41790 frames, 699540333 bytes
+mpp  : encoded 41820 frames, 700024804 bytes
+detect: 13980 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 41850 frames, 700509771 bytes
+mpp  : encoded 41880 frames, 701073223 bytes
+mpp  : encoded 41910 frames, 701506317 bytes
+detect: 14010 frames, boxes=2, infer=39.0 ms
+mpp  : encoded 41940 frames, 701976374 bytes
+mpp  : encoded 41970 frames, 702467184 bytes
+mpp  : encoded 42000 frames, 703044443 bytes
+detect: 14040 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 42030 frames, 703549345 bytes
+mpp  : encoded 42060 frames, 704048225 bytes
+mpp  : encoded 42090 frames, 704549197 bytes
+detect: 14070 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 42120 frames, 705009489 bytes
+mpp  : encoded 42150 frames, 705510898 bytes
+mpp  : encoded 42180 frames, 706000318 bytes
+detect: 14100 frames, boxes=5, infer=38.3 ms
+mpp  : encoded 42210 frames, 706563571 bytes
+mpp  : encoded 42240 frames, 706975197 bytes
+mpp  : encoded 42270 frames, 707454286 bytes
+detect: 14130 frames, boxes=3, infer=39.4 ms
+mpp  : encoded 42300 frames, 708026883 bytes
+mpp  : encoded 42330 frames, 708470328 bytes
+mpp  : encoded 42360 frames, 709012263 bytes
+detect: 14160 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 42390 frames, 709481586 bytes
+mpp  : encoded 42420 frames, 710003428 bytes
+mpp  : encoded 42450 frames, 710479580 bytes
+detect: 14190 frames, boxes=3, infer=36.6 ms
+mpp  : encoded 42480 frames, 711003308 bytes
+mpp  : encoded 42510 frames, 711510589 bytes
+mpp  : encoded 42540 frames, 712015282 bytes
+detect: 14220 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 42570 frames, 712531497 bytes
+mpp  : encoded 42600 frames, 713096568 bytes
+mpp  : encoded 42630 frames, 713567389 bytes
+detect: 14250 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 42660 frames, 714055675 bytes
+mpp  : encoded 42690 frames, 714554021 bytes
+mpp  : encoded 42720 frames, 715021728 bytes
+detect: 14280 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 42750 frames, 715529817 bytes
+mpp  : encoded 42780 frames, 716137460 bytes
+mpp  : encoded 42810 frames, 716529967 bytes
+detect: 14310 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 42840 frames, 717105982 bytes
+mpp  : encoded 42870 frames, 717614408 bytes
+mpp  : encoded 42900 frames, 718061448 bytes
+detect: 14340 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 42930 frames, 718541313 bytes
+mpp  : encoded 42960 frames, 719071177 bytes
+mpp  : encoded 42990 frames, 719525704 bytes
+detect: 14370 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 43020 frames, 720068760 bytes
+mpp  : encoded 43050 frames, 720641459 bytes
+mpp  : encoded 43080 frames, 721066889 bytes
+detect: 14400 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 43110 frames, 721562596 bytes
+mpp  : encoded 43140 frames, 722128801 bytes
+mpp  : encoded 43170 frames, 722572379 bytes
+detect: 14430 frames, boxes=2, infer=37.8 ms
+mpp  : encoded 43200 frames, 723083152 bytes
+mpp  : encoded 43230 frames, 723614133 bytes
+mpp  : encoded 43260 frames, 724098195 bytes
+detect: 14460 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 43290 frames, 724566382 bytes
+mpp  : encoded 43320 frames, 725098840 bytes
+mpp  : encoded 43350 frames, 725603201 bytes
+detect: 14490 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 43380 frames, 726106254 bytes
+mpp  : encoded 43410 frames, 726598822 bytes
+mpp  : encoded 43440 frames, 727096080 bytes
+detect: 14520 frames, boxes=2, infer=41.2 ms
+mpp  : encoded 43470 frames, 727617703 bytes
+mpp  : encoded 43500 frames, 728130640 bytes
+mpp  : encoded 43530 frames, 728609608 bytes
+detect: 14550 frames, boxes=2, infer=37.8 ms
+mpp  : encoded 43560 frames, 729091584 bytes
+mpp  : encoded 43590 frames, 729610421 bytes
+mpp  : encoded 43620 frames, 730144083 bytes
+detect: 14580 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 43650 frames, 730656082 bytes
+mpp  : encoded 43680 frames, 731186368 bytes
+mpp  : encoded 43710 frames, 731613250 bytes
+detect: 14610 frames, boxes=1, infer=36.4 ms
+mpp  : encoded 43740 frames, 732114657 bytes
+mpp  : encoded 43770 frames, 732624490 bytes
+detect: 14640 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 43800 frames, 733125863 bytes
+mpp  : encoded 43830 frames, 733681865 bytes
+mpp  : encoded 43860 frames, 734125774 bytes
+detect: 14670 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 43890 frames, 734641126 bytes
+mpp  : encoded 43920 frames, 735138486 bytes
+mpp  : encoded 43950 frames, 735652096 bytes
+detect: 14700 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 43980 frames, 736153376 bytes
+mpp  : encoded 44010 frames, 736637159 bytes
+mpp  : encoded 44040 frames, 737144621 bytes
+detect: 14730 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 44070 frames, 737642325 bytes
+mpp  : encoded 44100 frames, 738133163 bytes
+mpp  : encoded 44130 frames, 738641336 bytes
+detect: 14760 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 44160 frames, 739120281 bytes
+mpp  : encoded 44190 frames, 739608115 bytes
+mpp  : encoded 44220 frames, 740115378 bytes
+detect: 14790 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 44250 frames, 740623500 bytes
+mpp  : encoded 44280 frames, 741130913 bytes
+mpp  : encoded 44310 frames, 741706055 bytes
+detect: 14820 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 44340 frames, 742149326 bytes
+mpp  : encoded 44370 frames, 742654158 bytes
+mpp  : encoded 44400 frames, 743195072 bytes
+detect: 14850 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 44430 frames, 743674473 bytes
+mpp  : encoded 44460 frames, 744154326 bytes
+mpp  : encoded 44490 frames, 744607500 bytes
+detect: 14880 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 44520 frames, 745161081 bytes
+mpp  : encoded 44550 frames, 745673487 bytes
+mpp  : encoded 44580 frames, 746160393 bytes
+detect: 14910 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 44610 frames, 746688970 bytes
+mpp  : encoded 44640 frames, 747071849 bytes
+mpp  : encoded 44670 frames, 747608496 bytes
+detect: 14940 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 44700 frames, 748112608 bytes
+mpp  : encoded 44730 frames, 748667915 bytes
+mpp  : encoded 44760 frames, 749152540 bytes
+detect: 14970 frames, boxes=2, infer=37.1 ms
+mpp  : encoded 44790 frames, 749647394 bytes
+mpp  : encoded 44820 frames, 750158575 bytes
+mpp  : encoded 44850 frames, 750653720 bytes
+detect: 15000 frames, boxes=2, infer=40.3 ms
+mpp  : encoded 44880 frames, 751141520 bytes
+mpp  : encoded 44910 frames, 751656140 bytes
+mpp  : encoded 44940 frames, 752154539 bytes
+detect: 15030 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 44970 frames, 752676362 bytes
+mpp  : encoded 45000 frames, 753202069 bytes
+mpp  : encoded 45030 frames, 753765592 bytes
+detect: 15060 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 45060 frames, 754182274 bytes
+mpp  : encoded 45090 frames, 754694828 bytes
+mpp  : encoded 45120 frames, 755205218 bytes
+detect: 15090 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 45150 frames, 755768983 bytes
+mpp  : encoded 45180 frames, 756194081 bytes
+mpp  : encoded 45210 frames, 756683903 bytes
+detect: 15120 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 45240 frames, 757221997 bytes
+mpp  : encoded 45270 frames, 757785238 bytes
+mpp  : encoded 45300 frames, 758225929 bytes
+detect: 15150 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 45330 frames, 758755489 bytes
+mpp  : encoded 45360 frames, 759265215 bytes
+mpp  : encoded 45390 frames, 759769649 bytes
+detect: 15180 frames, boxes=2, infer=36.6 ms
+mpp  : encoded 45420 frames, 760253003 bytes
+mpp  : encoded 45450 frames, 760826996 bytes
+mpp  : encoded 45480 frames, 761335403 bytes
+detect: 15210 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 45510 frames, 761754238 bytes
+mpp  : encoded 45540 frames, 762302131 bytes
+mpp  : encoded 45570 frames, 762820835 bytes
+detect: 15240 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 45600 frames, 763337683 bytes
+mpp  : encoded 45630 frames, 763891039 bytes
+mpp  : encoded 45660 frames, 764311014 bytes
+detect: 15270 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 45690 frames, 764764970 bytes
+mpp  : encoded 45720 frames, 765318050 bytes
+mpp  : encoded 45750 frames, 765850118 bytes
+detect: 15300 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 45780 frames, 766325585 bytes
+mpp  : encoded 45810 frames, 766857619 bytes
+mpp  : encoded 45840 frames, 767348068 bytes
+detect: 15330 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 45870 frames, 767821147 bytes
+mpp  : encoded 45900 frames, 768328514 bytes
+mpp  : encoded 45930 frames, 768827589 bytes
+detect: 15360 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 45960 frames, 769292642 bytes
+mpp  : encoded 45990 frames, 769846109 bytes
+mpp  : encoded 46020 frames, 770350120 bytes
+detect: 15390 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 46050 frames, 770899555 bytes
+mpp  : encoded 46080 frames, 771322778 bytes
+mpp  : encoded 46110 frames, 771831029 bytes
+detect: 15420 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 46140 frames, 772309840 bytes
+mpp  : encoded 46170 frames, 772840475 bytes
+mpp  : encoded 46200 frames, 773339190 bytes
+detect: 15450 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 46230 frames, 773812770 bytes
+mpp  : encoded 46260 frames, 774374577 bytes
+mpp  : encoded 46290 frames, 774868385 bytes
+detect: 15480 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 46320 frames, 775344617 bytes
+mpp  : encoded 46350 frames, 775853269 bytes
+mpp  : encoded 46380 frames, 776284146 bytes
+detect: 15510 frames, boxes=4, infer=38.5 ms
+mpp  : encoded 46410 frames, 776807065 bytes
+mpp  : encoded 46440 frames, 777298506 bytes
+mpp  : encoded 46470 frames, 777848888 bytes
+detect: 15540 frames, boxes=3, infer=38.7 ms
+mpp  : encoded 46500 frames, 778359663 bytes
+mpp  : encoded 46530 frames, 778863869 bytes
+mpp  : encoded 46560 frames, 779391474 bytes
+detect: 15570 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 46590 frames, 779900074 bytes
+mpp  : encoded 46620 frames, 780386752 bytes
+mpp  : encoded 46650 frames, 780884594 bytes
+detect: 15600 frames, boxes=3, infer=37.8 ms
+mpp  : encoded 46680 frames, 781364962 bytes
+mpp  : encoded 46710 frames, 781894525 bytes
+mpp  : encoded 46740 frames, 782398848 bytes
+detect: 15630 frames, boxes=3, infer=39.6 ms
+mpp  : encoded 46770 frames, 782921911 bytes
+mpp  : encoded 46800 frames, 783447707 bytes
+mpp  : encoded 46830 frames, 783929390 bytes
+detect: 15660 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 46860 frames, 784475655 bytes
+mpp  : encoded 46890 frames, 784930855 bytes
+mpp  : encoded 46920 frames, 785453728 bytes
+detect: 15690 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 46950 frames, 785920480 bytes
+mpp  : encoded 46980 frames, 786379677 bytes
+mpp  : encoded 47010 frames, 786895624 bytes
+detect: 15720 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 47040 frames, 787398513 bytes
+mpp  : encoded 47070 frames, 787910212 bytes
+mpp  : encoded 47100 frames, 788410178 bytes
+detect: 15750 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 47130 frames, 788934061 bytes
+mpp  : encoded 47160 frames, 789421120 bytes
+mpp  : encoded 47190 frames, 789867470 bytes
+detect: 15780 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 47220 frames, 790460833 bytes
+mpp  : encoded 47250 frames, 790919450 bytes
+mpp  : encoded 47280 frames, 791399202 bytes
+detect: 15810 frames, boxes=3, infer=38.3 ms
+mpp  : encoded 47310 frames, 791892649 bytes
+mpp  : encoded 47340 frames, 792384364 bytes
+mpp  : encoded 47370 frames, 792896120 bytes
+detect: 15840 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 47400 frames, 793399862 bytes
+mpp  : encoded 47430 frames, 793906660 bytes
+mpp  : encoded 47460 frames, 794415177 bytes
+detect: 15870 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 47490 frames, 794937563 bytes
+mpp  : encoded 47520 frames, 795468153 bytes
+mpp  : encoded 47550 frames, 795932192 bytes
+detect: 15900 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 47580 frames, 796403745 bytes
+mpp  : encoded 47610 frames, 796904762 bytes
+mpp  : encoded 47640 frames, 797398155 bytes
+detect: 15930 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 47670 frames, 797876337 bytes
+mpp  : encoded 47700 frames, 798382935 bytes
+mpp  : encoded 47730 frames, 798885906 bytes
+detect: 15960 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 47760 frames, 799395620 bytes
+mpp  : encoded 47790 frames, 799984947 bytes
+mpp  : encoded 47820 frames, 800403890 bytes
+detect: 15990 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 47850 frames, 800933075 bytes
+mpp  : encoded 47880 frames, 801468097 bytes
+mpp  : encoded 47910 frames, 802002150 bytes
+detect: 16020 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 47940 frames, 802482616 bytes
+mpp  : encoded 47970 frames, 802974894 bytes
+mpp  : encoded 48000 frames, 803477754 bytes
+detect: 16050 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 48030 frames, 804030862 bytes
+mpp  : encoded 48060 frames, 804471338 bytes
+mpp  : encoded 48090 frames, 804986187 bytes
+detect: 16080 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 48120 frames, 805493178 bytes
+mpp  : encoded 48150 frames, 805992002 bytes
+mpp  : encoded 48180 frames, 806500209 bytes
+detect: 16110 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 48210 frames, 807009061 bytes
+mpp  : encoded 48240 frames, 807510784 bytes
+mpp  : encoded 48270 frames, 807996384 bytes
+detect: 16140 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 48300 frames, 808473213 bytes
+mpp  : encoded 48330 frames, 808969570 bytes
+mpp  : encoded 48360 frames, 809500362 bytes
+detect: 16170 frames, boxes=4, infer=36.7 ms
+mpp  : encoded 48390 frames, 809978525 bytes
+mpp  : encoded 48420 frames, 810468264 bytes
+mpp  : encoded 48450 frames, 810967597 bytes
+detect: 16200 frames, boxes=4, infer=38.9 ms
+mpp  : encoded 48480 frames, 811472092 bytes
+mpp  : encoded 48510 frames, 811992734 bytes
+mpp  : encoded 48540 frames, 812497818 bytes
+detect: 16230 frames, boxes=4, infer=40.0 ms
+mpp  : encoded 48570 frames, 813027886 bytes
+mpp  : encoded 48600 frames, 813530809 bytes
+mpp  : encoded 48630 frames, 814044151 bytes
+detect: 16260 frames, boxes=5, infer=38.2 ms
+mpp  : encoded 48660 frames, 814550466 bytes
+mpp  : encoded 48690 frames, 815052357 bytes
+mpp  : encoded 48720 frames, 815568152 bytes
+detect: 16290 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 48750 frames, 816052270 bytes
+mpp  : encoded 48780 frames, 816553813 bytes
+mpp  : encoded 48810 frames, 817036505 bytes
+detect: 16320 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 48840 frames, 817593165 bytes
+mpp  : encoded 48870 frames, 818069787 bytes
+mpp  : encoded 48900 frames, 818531306 bytes
+detect: 16350 frames, boxes=3, infer=41.8 ms
+mpp  : encoded 48930 frames, 819054159 bytes
+mpp  : encoded 48960 frames, 819562875 bytes
+mpp  : encoded 48990 frames, 820072055 bytes
+detect: 16380 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 49020 frames, 820599131 bytes
+mpp  : encoded 49050 frames, 821096346 bytes
+mpp  : encoded 49080 frames, 821589560 bytes
+detect: 16410 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 49110 frames, 822097228 bytes
+mpp  : encoded 49140 frames, 822602480 bytes
+mpp  : encoded 49170 frames, 823116258 bytes
+detect: 16440 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 49200 frames, 823605377 bytes
+mpp  : encoded 49230 frames, 824126658 bytes
+mpp  : encoded 49260 frames, 824630998 bytes
+detect: 16470 frames, boxes=2, infer=38.5 ms
+mpp  : encoded 49290 frames, 825085114 bytes
+mpp  : encoded 49320 frames, 825578388 bytes
+mpp  : encoded 49350 frames, 826062726 bytes
+detect: 16500 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 49380 frames, 826600351 bytes
+mpp  : encoded 49410 frames, 827108515 bytes
+mpp  : encoded 49440 frames, 827611428 bytes
+detect: 16530 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 49470 frames, 828132446 bytes
+mpp  : encoded 49500 frames, 828562118 bytes
+mpp  : encoded 49530 frames, 829092319 bytes
+detect: 16560 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 49560 frames, 829647456 bytes
+mpp  : encoded 49590 frames, 830149002 bytes
+mpp  : encoded 49620 frames, 830625981 bytes
+detect: 16590 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 49650 frames, 831138239 bytes
+mpp  : encoded 49680 frames, 831637979 bytes
+mpp  : encoded 49710 frames, 832091377 bytes
+detect: 16620 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 49740 frames, 832619664 bytes
+mpp  : encoded 49770 frames, 833125378 bytes
+mpp  : encoded 49800 frames, 833611204 bytes
+detect: 16650 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 49830 frames, 834115315 bytes
+mpp  : encoded 49860 frames, 834626365 bytes
+mpp  : encoded 49890 frames, 835144809 bytes
+detect: 16680 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 49920 frames, 835666479 bytes
+mpp  : encoded 49950 frames, 836115236 bytes
+mpp  : encoded 49980 frames, 836652194 bytes
+detect: 16710 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 50010 frames, 837131237 bytes
+mpp  : encoded 50040 frames, 837659380 bytes
+mpp  : encoded 50070 frames, 838119783 bytes
+detect: 16740 frames, boxes=3, infer=36.4 ms
+mpp  : encoded 50100 frames, 838650530 bytes
+mpp  : encoded 50130 frames, 839183646 bytes
+mpp  : encoded 50160 frames, 839649661 bytes
+detect: 16770 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 50190 frames, 840212447 bytes
+mpp  : encoded 50220 frames, 840696914 bytes
+mpp  : encoded 50250 frames, 841188020 bytes
+detect: 16800 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 50280 frames, 841659898 bytes
+mpp  : encoded 50310 frames, 842190537 bytes
+mpp  : encoded 50340 frames, 842627613 bytes
+detect: 16830 frames, boxes=3, infer=38.5 ms
+mpp  : encoded 50370 frames, 843111581 bytes
+mpp  : encoded 50400 frames, 843641178 bytes
+mpp  : encoded 50430 frames, 844147085 bytes
+detect: 16860 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 50460 frames, 844673354 bytes
+mpp  : encoded 50490 frames, 845174139 bytes
+mpp  : encoded 50520 frames, 845690238 bytes
+detect: 16890 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 50550 frames, 846218150 bytes
+mpp  : encoded 50580 frames, 846682636 bytes
+mpp  : encoded 50610 frames, 847194436 bytes
+detect: 16920 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 50640 frames, 847692390 bytes
+mpp  : encoded 50670 frames, 848134369 bytes
+mpp  : encoded 50700 frames, 848635489 bytes
+detect: 16950 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 50730 frames, 849147352 bytes
+mpp  : encoded 50760 frames, 849660725 bytes
+mpp  : encoded 50790 frames, 850191424 bytes
+detect: 16980 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 50820 frames, 850686322 bytes
+mpp  : encoded 50850 frames, 851190212 bytes
+mpp  : encoded 50880 frames, 851699769 bytes
+detect: 17010 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 50910 frames, 852210510 bytes
+mpp  : encoded 50940 frames, 852692077 bytes
+mpp  : encoded 50970 frames, 853246969 bytes
+detect: 17040 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 51000 frames, 853742862 bytes
+mpp  : encoded 51030 frames, 854179794 bytes
+mpp  : encoded 51060 frames, 854746284 bytes
+detect: 17070 frames, boxes=1, infer=39.6 ms
+mpp  : encoded 51090 frames, 855219616 bytes
+mpp  : encoded 51120 frames, 855721650 bytes
+mpp  : encoded 51150 frames, 856239230 bytes
+detect: 17100 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 51180 frames, 856761098 bytes
+mpp  : encoded 51210 frames, 857128055 bytes
+mpp  : encoded 51240 frames, 857644421 bytes
+detect: 17130 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 51270 frames, 858187785 bytes
+mpp  : encoded 51300 frames, 858705574 bytes
+mpp  : encoded 51330 frames, 859201617 bytes
+detect: 17160 frames, boxes=3, infer=36.8 ms
+mpp  : encoded 51360 frames, 859713996 bytes
+mpp  : encoded 51390 frames, 860201127 bytes
+mpp  : encoded 51420 frames, 860818931 bytes
+detect: 17190 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 51450 frames, 861195081 bytes
+mpp  : encoded 51480 frames, 861649666 bytes
+mpp  : encoded 51510 frames, 862186747 bytes
+detect: 17220 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 51540 frames, 862762841 bytes
+mpp  : encoded 51570 frames, 863230798 bytes
+mpp  : encoded 51600 frames, 863677740 bytes
+detect: 17250 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 51630 frames, 864267187 bytes
+mpp  : encoded 51660 frames, 864762504 bytes
+mpp  : encoded 51690 frames, 865207941 bytes
+detect: 17280 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 51720 frames, 865680998 bytes
+mpp  : encoded 51750 frames, 866228929 bytes
+mpp  : encoded 51780 frames, 866741096 bytes
+detect: 17310 frames, boxes=3, infer=37.1 ms
+mpp  : encoded 51810 frames, 867214657 bytes
+mpp  : encoded 51840 frames, 867720656 bytes
+mpp  : encoded 51870 frames, 868195001 bytes
+detect: 17340 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 51900 frames, 868685369 bytes
+mpp  : encoded 51930 frames, 869171402 bytes
+mpp  : encoded 51960 frames, 869661396 bytes
+detect: 17370 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 51990 frames, 870174494 bytes
+mpp  : encoded 52020 frames, 870713692 bytes
+mpp  : encoded 52050 frames, 871238186 bytes
+detect: 17400 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 52080 frames, 871722619 bytes
+mpp  : encoded 52110 frames, 872191246 bytes
+mpp  : encoded 52140 frames, 872716344 bytes
+detect: 17430 frames, boxes=3, infer=40.6 ms
+mpp  : encoded 52170 frames, 873212613 bytes
+mpp  : encoded 52200 frames, 873726233 bytes
+mpp  : encoded 52230 frames, 874217169 bytes
+detect: 17460 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 52260 frames, 874714182 bytes
+mpp  : encoded 52290 frames, 875258362 bytes
+mpp  : encoded 52320 frames, 875792170 bytes
+detect: 17490 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 52350 frames, 876272134 bytes
+mpp  : encoded 52380 frames, 876736337 bytes
+mpp  : encoded 52410 frames, 877243901 bytes
+detect: 17520 frames, boxes=4, infer=38.3 ms
+mpp  : encoded 52440 frames, 877721038 bytes
+mpp  : encoded 52470 frames, 878232340 bytes
+mpp  : encoded 52500 frames, 878731415 bytes
+detect: 17550 frames, boxes=3, infer=39.7 ms
+mpp  : encoded 52530 frames, 879250718 bytes
+mpp  : encoded 52560 frames, 879736574 bytes
+mpp  : encoded 52590 frames, 880231970 bytes
+detect: 17580 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 52620 frames, 880744869 bytes
+mpp  : encoded 52650 frames, 881251704 bytes
+mpp  : encoded 52680 frames, 881766746 bytes
+detect: 17610 frames, boxes=3, infer=37.5 ms
+mpp  : encoded 52710 frames, 882269467 bytes
+mpp  : encoded 52740 frames, 882791996 bytes
+mpp  : encoded 52770 frames, 883255113 bytes
+detect: 17640 frames, boxes=1, infer=38.7 ms
+mpp  : encoded 52800 frames, 883764784 bytes
+mpp  : encoded 52830 frames, 884284573 bytes
+mpp  : encoded 52860 frames, 884831799 bytes
+detect: 17670 frames, boxes=3, infer=38.6 ms
+mpp  : encoded 52890 frames, 885242552 bytes
+mpp  : encoded 52920 frames, 885736695 bytes
+mpp  : encoded 52950 frames, 886273003 bytes
+detect: 17700 frames, boxes=4, infer=41.0 ms
+mpp  : encoded 52980 frames, 886791409 bytes
+mpp  : encoded 53010 frames, 887304804 bytes
+mpp  : encoded 53040 frames, 887812994 bytes
+detect: 17730 frames, boxes=3, infer=37.0 ms
+mpp  : encoded 53070 frames, 888288340 bytes
+mpp  : encoded 53100 frames, 888802611 bytes
+mpp  : encoded 53130 frames, 889308971 bytes
+detect: 17760 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 53160 frames, 889827804 bytes
+mpp  : encoded 53190 frames, 890322325 bytes
+mpp  : encoded 53220 frames, 890818220 bytes
+detect: 17790 frames, boxes=2, infer=39.9 ms
+mpp  : encoded 53250 frames, 891336858 bytes
+mpp  : encoded 53280 frames, 891869292 bytes
+mpp  : encoded 53310 frames, 892400216 bytes
+detect: 17820 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 53340 frames, 892886936 bytes
+mpp  : encoded 53370 frames, 893399999 bytes
+mpp  : encoded 53400 frames, 893881807 bytes
+detect: 17850 frames, boxes=1, infer=37.5 ms
+mpp  : encoded 53430 frames, 894366806 bytes
+mpp  : encoded 53460 frames, 894818874 bytes
+mpp  : encoded 53490 frames, 895332572 bytes
+detect: 17880 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 53520 frames, 895861170 bytes
+mpp  : encoded 53550 frames, 896358573 bytes
+mpp  : encoded 53580 frames, 896833820 bytes
+detect: 17910 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 53610 frames, 897356198 bytes
+mpp  : encoded 53640 frames, 897839179 bytes
+mpp  : encoded 53670 frames, 898320574 bytes
+detect: 17940 frames, boxes=3, infer=38.0 ms
+mpp  : encoded 53700 frames, 898829842 bytes
+mpp  : encoded 53730 frames, 899377453 bytes
+mpp  : encoded 53760 frames, 899855604 bytes
+detect: 17970 frames, boxes=3, infer=38.2 ms
+mpp  : encoded 53790 frames, 900343469 bytes
+mpp  : encoded 53820 frames, 900871421 bytes
+mpp  : encoded 53850 frames, 901347581 bytes
+detect: 18000 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 53880 frames, 901843072 bytes
+mpp  : encoded 53910 frames, 902338674 bytes
+mpp  : encoded 53940 frames, 902802373 bytes
+detect: 18030 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 53970 frames, 903304293 bytes
+mpp  : encoded 54000 frames, 903901554 bytes
+mpp  : encoded 54030 frames, 904301831 bytes
+detect: 18060 frames, boxes=1, infer=36.5 ms
+mpp  : encoded 54060 frames, 904842453 bytes
+mpp  : encoded 54090 frames, 905356120 bytes
+mpp  : encoded 54120 frames, 905847941 bytes
+detect: 18090 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 54150 frames, 906360398 bytes
+mpp  : encoded 54180 frames, 906883844 bytes
+mpp  : encoded 54210 frames, 907384598 bytes
+detect: 18120 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 54240 frames, 907875307 bytes
+mpp  : encoded 54270 frames, 908373682 bytes
+mpp  : encoded 54300 frames, 908896949 bytes
+detect: 18150 frames, boxes=2, infer=37.1 ms
+mpp  : encoded 54330 frames, 909420878 bytes
+mpp  : encoded 54360 frames, 909966391 bytes
+mpp  : encoded 54390 frames, 910434891 bytes
+detect: 18180 frames, boxes=0, infer=39.2 ms
+mpp  : encoded 54420 frames, 910901830 bytes
+mpp  : encoded 54450 frames, 911405119 bytes
+mpp  : encoded 54480 frames, 912010124 bytes
+detect: 18210 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 54510 frames, 912407319 bytes
+mpp  : encoded 54540 frames, 912928273 bytes
+mpp  : encoded 54570 frames, 913456818 bytes
+detect: 18240 frames, boxes=2, infer=37.4 ms
+mpp  : encoded 54600 frames, 913963949 bytes
+mpp  : encoded 54630 frames, 914546431 bytes
+mpp  : encoded 54660 frames, 914987810 bytes
+detect: 18270 frames, boxes=1, infer=39.3 ms
+mpp  : encoded 54690 frames, 915497718 bytes
+mpp  : encoded 54720 frames, 916038581 bytes
+detect: 18300 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 54750 frames, 916475178 bytes
+mpp  : encoded 54780 frames, 916980636 bytes
+mpp  : encoded 54810 frames, 917532023 bytes
+detect: 18330 frames, boxes=2, infer=37.3 ms
+mpp  : encoded 54840 frames, 918005634 bytes
+mpp  : encoded 54870 frames, 918515767 bytes
+mpp  : encoded 54900 frames, 919021337 bytes
+detect: 18360 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 54930 frames, 919555169 bytes
+mpp  : encoded 54960 frames, 920039670 bytes
+mpp  : encoded 54990 frames, 920512932 bytes
+detect: 18390 frames, boxes=1, infer=39.4 ms
+mpp  : encoded 55020 frames, 921007417 bytes
+mpp  : encoded 55050 frames, 921570946 bytes
+mpp  : encoded 55080 frames, 922005320 bytes
+detect: 18420 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 55110 frames, 922529335 bytes
+mpp  : encoded 55140 frames, 923038649 bytes
+mpp  : encoded 55170 frames, 923494990 bytes
+detect: 18450 frames, boxes=1, infer=36.8 ms
+mpp  : encoded 55200 frames, 924015056 bytes
+mpp  : encoded 55230 frames, 924537621 bytes
+mpp  : encoded 55260 frames, 925018021 bytes
+detect: 18480 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 55290 frames, 925511641 bytes
+mpp  : encoded 55320 frames, 926106884 bytes
+mpp  : encoded 55350 frames, 926563333 bytes
+detect: 18510 frames, boxes=1, infer=41.7 ms
+mpp  : encoded 55380 frames, 927025624 bytes
+mpp  : encoded 55410 frames, 927529848 bytes
+mpp  : encoded 55440 frames, 928045009 bytes
+detect: 18540 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 55470 frames, 928535906 bytes
+mpp  : encoded 55500 frames, 929036245 bytes
+mpp  : encoded 55530 frames, 929530323 bytes
+detect: 18570 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 55560 frames, 930143863 bytes
+mpp  : encoded 55590 frames, 930495437 bytes
+mpp  : encoded 55620 frames, 930990396 bytes
+detect: 18600 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 55650 frames, 931512384 bytes
+mpp  : encoded 55680 frames, 932060728 bytes
+mpp  : encoded 55710 frames, 932646205 bytes
+detect: 18630 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 55740 frames, 933046462 bytes
+mpp  : encoded 55770 frames, 933522183 bytes
+mpp  : encoded 55800 frames, 934076217 bytes
+detect: 18660 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 55830 frames, 934591232 bytes
+mpp  : encoded 55860 frames, 935106801 bytes
+mpp  : encoded 55890 frames, 935602544 bytes
+detect: 18690 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 55920 frames, 936114300 bytes
+mpp  : encoded 55950 frames, 936639891 bytes
+mpp  : encoded 55980 frames, 937136424 bytes
+detect: 18720 frames, boxes=2, infer=36.9 ms
+mpp  : encoded 56010 frames, 937640079 bytes
+mpp  : encoded 56040 frames, 938149397 bytes
+mpp  : encoded 56070 frames, 938665868 bytes
+detect: 18750 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 56100 frames, 939173335 bytes
+mpp  : encoded 56130 frames, 939630718 bytes
+mpp  : encoded 56160 frames, 940162494 bytes
+detect: 18780 frames, boxes=2, infer=39.5 ms
+mpp  : encoded 56190 frames, 940641697 bytes
+mpp  : encoded 56220 frames, 941139515 bytes
+mpp  : encoded 56250 frames, 941654200 bytes
+detect: 18810 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 56280 frames, 942160635 bytes
+mpp  : encoded 56310 frames, 942666688 bytes
+mpp  : encoded 56340 frames, 943163744 bytes
+detect: 18840 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 56370 frames, 943666639 bytes
+mpp  : encoded 56400 frames, 944173202 bytes
+mpp  : encoded 56430 frames, 944670444 bytes
+detect: 18870 frames, boxes=2, infer=37.7 ms
+mpp  : encoded 56460 frames, 945184416 bytes
+mpp  : encoded 56490 frames, 945695240 bytes
+mpp  : encoded 56520 frames, 946180162 bytes
+detect: 18900 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 56550 frames, 946748003 bytes
+mpp  : encoded 56580 frames, 947190213 bytes
+mpp  : encoded 56610 frames, 947664773 bytes
+detect: 18930 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 56640 frames, 948195486 bytes
+mpp  : encoded 56670 frames, 948680004 bytes
+mpp  : encoded 56700 frames, 949176573 bytes
+detect: 18960 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 56730 frames, 949783311 bytes
+mpp  : encoded 56760 frames, 950213141 bytes
+mpp  : encoded 56790 frames, 950727279 bytes
+detect: 18990 frames, boxes=0, infer=37.1 ms
+mpp  : encoded 56820 frames, 951189853 bytes
+mpp  : encoded 56850 frames, 951762341 bytes
+mpp  : encoded 56880 frames, 952183706 bytes
+detect: 19020 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 56910 frames, 952637250 bytes
+mpp  : encoded 56940 frames, 953264930 bytes
+mpp  : encoded 56970 frames, 953618195 bytes
+detect: 19050 frames, boxes=0, infer=37.2 ms
+mpp  : encoded 57000 frames, 954215695 bytes
+mpp  : encoded 57030 frames, 954664675 bytes
+mpp  : encoded 57060 frames, 955192870 bytes
+detect: 19080 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 57090 frames, 955675176 bytes
+mpp  : encoded 57120 frames, 956234849 bytes
+mpp  : encoded 57150 frames, 956679272 bytes
+detect: 19110 frames, boxes=2, infer=37.1 ms
+mpp  : encoded 57180 frames, 957171565 bytes
+mpp  : encoded 57210 frames, 957701228 bytes
+mpp  : encoded 57240 frames, 958221984 bytes
+detect: 19140 frames, boxes=2, infer=37.7 ms
+mpp  : encoded 57270 frames, 958745884 bytes
+mpp  : encoded 57300 frames, 959201618 bytes
+mpp  : encoded 57330 frames, 959750288 bytes
+detect: 19170 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 57360 frames, 960164960 bytes
+mpp  : encoded 57390 frames, 960702149 bytes
+mpp  : encoded 57420 frames, 961362529 bytes
+detect: 19200 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 57450 frames, 961740015 bytes
+mpp  : encoded 57480 frames, 962190193 bytes
+mpp  : encoded 57510 frames, 962713148 bytes
+detect: 19230 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 57540 frames, 963218009 bytes
+mpp  : encoded 57570 frames, 963720246 bytes
+mpp  : encoded 57600 frames, 964193947 bytes
+detect: 19260 frames, boxes=1, infer=40.5 ms
+mpp  : encoded 57630 frames, 964713015 bytes
+mpp  : encoded 57660 frames, 965207845 bytes
+mpp  : encoded 57690 frames, 965732419 bytes
+detect: 19290 frames, boxes=1, infer=36.4 ms
+mpp  : encoded 57720 frames, 966201614 bytes
+mpp  : encoded 57750 frames, 966699197 bytes
+mpp  : encoded 57780 frames, 967248007 bytes
+detect: 19320 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 57810 frames, 967750211 bytes
+mpp  : encoded 57840 frames, 968235971 bytes
+mpp  : encoded 57870 frames, 968755606 bytes
+detect: 19350 frames, boxes=1, infer=37.7 ms
+mpp  : encoded 57900 frames, 969257890 bytes
+mpp  : encoded 57930 frames, 969751544 bytes
+mpp  : encoded 57960 frames, 970278442 bytes
+detect: 19380 frames, boxes=0, infer=39.5 ms
+mpp  : encoded 57990 frames, 970786209 bytes
+mpp  : encoded 58020 frames, 971299462 bytes
+mpp  : encoded 58050 frames, 971760044 bytes
+detect: 19410 frames, boxes=1, infer=39.2 ms
+mpp  : encoded 58080 frames, 972263330 bytes
+mpp  : encoded 58110 frames, 972768521 bytes
+mpp  : encoded 58140 frames, 973296250 bytes
+detect: 19440 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 58170 frames, 973824611 bytes
+mpp  : encoded 58200 frames, 974303297 bytes
+mpp  : encoded 58230 frames, 974796932 bytes
+detect: 19470 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 58260 frames, 975315581 bytes
+mpp  : encoded 58290 frames, 975798227 bytes
+mpp  : encoded 58320 frames, 976352889 bytes
+detect: 19500 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 58350 frames, 976798273 bytes
+mpp  : encoded 58380 frames, 977384870 bytes
+mpp  : encoded 58410 frames, 977853708 bytes
+detect: 19530 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 58440 frames, 978344677 bytes
+mpp  : encoded 58470 frames, 978828797 bytes
+mpp  : encoded 58500 frames, 979360920 bytes
+detect: 19560 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 58530 frames, 979886676 bytes
+mpp  : encoded 58560 frames, 980393420 bytes
+mpp  : encoded 58590 frames, 980916109 bytes
+detect: 19590 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 58620 frames, 981456870 bytes
+mpp  : encoded 58650 frames, 981861893 bytes
+mpp  : encoded 58680 frames, 982358552 bytes
+detect: 19620 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 58710 frames, 982902642 bytes
+mpp  : encoded 58740 frames, 983398746 bytes
+mpp  : encoded 58770 frames, 983939369 bytes
+detect: 19650 frames, boxes=0, infer=38.9 ms
+mpp  : encoded 58800 frames, 984416606 bytes
+mpp  : encoded 58830 frames, 984918210 bytes
+mpp  : encoded 58860 frames, 985437833 bytes
+detect: 19680 frames, boxes=0, infer=37.3 ms
+mpp  : encoded 58890 frames, 985982065 bytes
+mpp  : encoded 58920 frames, 986477392 bytes
+mpp  : encoded 58950 frames, 986923399 bytes
+detect: 19710 frames, boxes=0, infer=36.7 ms
+mpp  : encoded 58980 frames, 987435405 bytes
+mpp  : encoded 59010 frames, 987954726 bytes
+mpp  : encoded 59040 frames, 988449207 bytes
+detect: 19740 frames, boxes=0, infer=39.6 ms
+mpp  : encoded 59070 frames, 988939217 bytes
+mpp  : encoded 59100 frames, 989423573 bytes
+mpp  : encoded 59130 frames, 989967243 bytes
+detect: 19770 frames, boxes=0, infer=39.5 ms
+mpp  : encoded 59160 frames, 990460541 bytes
+mpp  : encoded 59190 frames, 990965406 bytes
+mpp  : encoded 59220 frames, 991460114 bytes
+detect: 19800 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 59250 frames, 991966556 bytes
+mpp  : encoded 59280 frames, 992456874 bytes
+mpp  : encoded 59310 frames, 993003376 bytes
+detect: 19830 frames, boxes=1, infer=39.3 ms
+mpp  : encoded 59340 frames, 993567744 bytes
+mpp  : encoded 59370 frames, 993998694 bytes
+mpp  : encoded 59400 frames, 994488497 bytes
+detect: 19860 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 59430 frames, 995012204 bytes
+mpp  : encoded 59460 frames, 995553781 bytes
+mpp  : encoded 59490 frames, 996017361 bytes
+detect: 19890 frames, boxes=2, infer=39.2 ms
+mpp  : encoded 59520 frames, 996475916 bytes
+mpp  : encoded 59550 frames, 997012902 bytes
+mpp  : encoded 59580 frames, 997520413 bytes
+detect: 19920 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 59610 frames, 998014766 bytes
+mpp  : encoded 59640 frames, 998507513 bytes
+mpp  : encoded 59670 frames, 998986122 bytes
+detect: 19950 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 59700 frames, 999495277 bytes
+mpp  : encoded 59730 frames, 999992917 bytes
+mpp  : encoded 59760 frames, 1000485455 bytes
+detect: 19980 frames, boxes=0, infer=37.5 ms
+mpp  : encoded 59790 frames, 1001018307 bytes
+mpp  : encoded 59820 frames, 1001513326 bytes
+mpp  : encoded 59850 frames, 1002036841 bytes
+detect: 20010 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 59880 frames, 1002534194 bytes
+mpp  : encoded 59910 frames, 1003046399 bytes
+mpp  : encoded 59940 frames, 1003544447 bytes
+detect: 20040 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 59970 frames, 1004057981 bytes
+mpp  : encoded 60000 frames, 1004562511 bytes
+mpp  : encoded 60030 frames, 1005062405 bytes
+detect: 20070 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 60060 frames, 1005588185 bytes
+mpp  : encoded 60090 frames, 1006007024 bytes
+mpp  : encoded 60120 frames, 1006554167 bytes
+detect: 20100 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 60150 frames, 1007037282 bytes
+mpp  : encoded 60180 frames, 1007549822 bytes
+mpp  : encoded 60210 frames, 1008087486 bytes
+detect: 20130 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 60240 frames, 1008593186 bytes
+mpp  : encoded 60270 frames, 1009053936 bytes
+mpp  : encoded 60300 frames, 1009584301 bytes
+detect: 20160 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 60330 frames, 1010031635 bytes
+mpp  : encoded 60360 frames, 1010554409 bytes
+mpp  : encoded 60390 frames, 1011069523 bytes
+detect: 20190 frames, boxes=0, infer=37.7 ms
+mpp  : encoded 60420 frames, 1011622419 bytes
+mpp  : encoded 60450 frames, 1012042665 bytes
+mpp  : encoded 60480 frames, 1012550805 bytes
+detect: 20220 frames, boxes=0, infer=37.9 ms
+mpp  : encoded 60510 frames, 1013069190 bytes
+mpp  : encoded 60540 frames, 1013601315 bytes
+mpp  : encoded 60570 frames, 1014091518 bytes
+detect: 20250 frames, boxes=0, infer=39.8 ms
+mpp  : encoded 60600 frames, 1014606965 bytes
+mpp  : encoded 60630 frames, 1015179627 bytes
+mpp  : encoded 60660 frames, 1015636010 bytes
+detect: 20280 frames, boxes=0, infer=36.7 ms
+mpp  : encoded 60690 frames, 1016161328 bytes
+mpp  : encoded 60720 frames, 1016636907 bytes
+mpp  : encoded 60750 frames, 1017180038 bytes
+detect: 20310 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 60780 frames, 1017661755 bytes
+mpp  : encoded 60810 frames, 1018175677 bytes
+mpp  : encoded 60840 frames, 1018680674 bytes
+detect: 20340 frames, boxes=1, infer=37.7 ms
+mpp  : encoded 60870 frames, 1019162917 bytes
+mpp  : encoded 60900 frames, 1019671020 bytes
+mpp  : encoded 60930 frames, 1020170046 bytes
+detect: 20370 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 60960 frames, 1020698658 bytes
+mpp  : encoded 60990 frames, 1021212679 bytes
+mpp  : encoded 61020 frames, 1021638561 bytes
+detect: 20400 frames, boxes=0, infer=37.7 ms
+mpp  : encoded 61050 frames, 1022205366 bytes
+mpp  : encoded 61080 frames, 1022663489 bytes
+mpp  : encoded 61110 frames, 1023212445 bytes
+detect: 20430 frames, boxes=0, infer=37.8 ms
+mpp  : encoded 61140 frames, 1023694007 bytes
+mpp  : encoded 61170 frames, 1024194442 bytes
+mpp  : encoded 61200 frames, 1024708298 bytes
+detect: 20460 frames, boxes=2, infer=38.4 ms
+mpp  : encoded 61230 frames, 1025220337 bytes
+mpp  : encoded 61260 frames, 1025732714 bytes
+mpp  : encoded 61290 frames, 1026233026 bytes
+detect: 20490 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 61320 frames, 1026753041 bytes
+mpp  : encoded 61350 frames, 1027274499 bytes
+mpp  : encoded 61380 frames, 1027654740 bytes
+detect: 20520 frames, boxes=0, infer=38.9 ms
+mpp  : encoded 61410 frames, 1028285481 bytes
+mpp  : encoded 61440 frames, 1028759182 bytes
+mpp  : encoded 61470 frames, 1029201755 bytes
+detect: 20550 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 61500 frames, 1029818979 bytes
+mpp  : encoded 61530 frames, 1030228793 bytes
+mpp  : encoded 61560 frames, 1030667320 bytes
+detect: 20580 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 61590 frames, 1031201009 bytes
+mpp  : encoded 61620 frames, 1031744294 bytes
+mpp  : encoded 61650 frames, 1032147286 bytes
+detect: 20610 frames, boxes=0, infer=37.9 ms
+mpp  : encoded 61680 frames, 1032638383 bytes
+mpp  : encoded 61710 frames, 1033288424 bytes
+mpp  : encoded 61740 frames, 1033711696 bytes
+detect: 20640 frames, boxes=1, infer=39.1 ms
+mpp  : encoded 61770 frames, 1034163188 bytes
+mpp  : encoded 61800 frames, 1034691118 bytes
+mpp  : encoded 61830 frames, 1035177237 bytes
+detect: 20670 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 61860 frames, 1035670507 bytes
+mpp  : encoded 61890 frames, 1036216895 bytes
+mpp  : encoded 61920 frames, 1036731343 bytes
+detect: 20700 frames, boxes=1, infer=36.6 ms
+mpp  : encoded 61950 frames, 1037213596 bytes
+mpp  : encoded 61980 frames, 1037680422 bytes
+mpp  : encoded 62010 frames, 1038180963 bytes
+detect: 20730 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 62040 frames, 1038745464 bytes
+mpp  : encoded 62070 frames, 1039208834 bytes
+mpp  : encoded 62100 frames, 1039672453 bytes
+detect: 20760 frames, boxes=0, infer=41.4 ms
+mpp  : encoded 62130 frames, 1040200551 bytes
+mpp  : encoded 62160 frames, 1040668290 bytes
+mpp  : encoded 62190 frames, 1041270675 bytes
+detect: 20790 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 62220 frames, 1041650859 bytes
+mpp  : encoded 62250 frames, 1042162285 bytes
+mpp  : encoded 62280 frames, 1042675868 bytes
+detect: 20820 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 62310 frames, 1043250282 bytes
+mpp  : encoded 62340 frames, 1043686063 bytes
+mpp  : encoded 62370 frames, 1044129667 bytes
+detect: 20850 frames, boxes=0, infer=37.7 ms
+mpp  : encoded 62400 frames, 1044667672 bytes
+mpp  : encoded 62430 frames, 1045199623 bytes
+mpp  : encoded 62460 frames, 1045711149 bytes
+detect: 20880 frames, boxes=0, infer=39.4 ms
+mpp  : encoded 62490 frames, 1046211722 bytes
+mpp  : encoded 62520 frames, 1046716206 bytes
+mpp  : encoded 62550 frames, 1047230046 bytes
+detect: 20910 frames, boxes=0, infer=39.1 ms
+mpp  : encoded 62580 frames, 1047747826 bytes
+mpp  : encoded 62610 frames, 1048224144 bytes
+mpp  : encoded 62640 frames, 1048732317 bytes
+detect: 20940 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 62670 frames, 1049315372 bytes
+mpp  : encoded 62700 frames, 1049738292 bytes
+mpp  : encoded 62730 frames, 1050220165 bytes
+detect: 20970 frames, boxes=1, infer=36.9 ms
+mpp  : encoded 62760 frames, 1050725434 bytes
+mpp  : encoded 62790 frames, 1051254745 bytes
+mpp  : encoded 62820 frames, 1051757800 bytes
+detect: 21000 frames, boxes=1, infer=39.7 ms
+mpp  : encoded 62850 frames, 1052259240 bytes
+mpp  : encoded 62880 frames, 1052763809 bytes
+mpp  : encoded 62910 frames, 1053261046 bytes
+detect: 21030 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 62940 frames, 1053802421 bytes
+mpp  : encoded 62970 frames, 1054316738 bytes
+mpp  : encoded 63000 frames, 1054815923 bytes
+detect: 21060 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 63030 frames, 1055190271 bytes
+mpp  : encoded 63060 frames, 1055740214 bytes
+mpp  : encoded 63090 frames, 1056283236 bytes
+detect: 21090 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 63120 frames, 1056770267 bytes
+mpp  : encoded 63150 frames, 1057311648 bytes
+mpp  : encoded 63180 frames, 1057818088 bytes
+detect: 21120 frames, boxes=0, infer=38.0 ms
+mpp  : encoded 63210 frames, 1058331857 bytes
+mpp  : encoded 63240 frames, 1058844789 bytes
+mpp  : encoded 63270 frames, 1059342421 bytes
+detect: 21150 frames, boxes=0, infer=38.5 ms
+mpp  : encoded 63300 frames, 1059854216 bytes
+mpp  : encoded 63330 frames, 1060374991 bytes
+mpp  : encoded 63360 frames, 1060878807 bytes
+detect: 21180 frames, boxes=0, infer=38.3 ms
+mpp  : encoded 63390 frames, 1061361298 bytes
+mpp  : encoded 63420 frames, 1061832356 bytes
+mpp  : encoded 63450 frames, 1062333387 bytes
+detect: 21210 frames, boxes=0, infer=39.4 ms
+mpp  : encoded 63480 frames, 1062901406 bytes
+mpp  : encoded 63510 frames, 1063376581 bytes
+mpp  : encoded 63540 frames, 1063874254 bytes
+detect: 21240 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 63570 frames, 1064430416 bytes
+mpp  : encoded 63600 frames, 1064950179 bytes
+mpp  : encoded 63630 frames, 1065391269 bytes
+detect: 21270 frames, boxes=0, infer=36.6 ms
+mpp  : encoded 63660 frames, 1065937859 bytes
+mpp  : encoded 63690 frames, 1066343273 bytes
+mpp  : encoded 63720 frames, 1066858783 bytes
+detect: 21300 frames, boxes=1, infer=37.3 ms
+mpp  : encoded 63750 frames, 1067390445 bytes
+mpp  : encoded 63780 frames, 1067872786 bytes
+mpp  : encoded 63810 frames, 1068506952 bytes
+detect: 21330 frames, boxes=0, infer=38.9 ms
+mpp  : encoded 63840 frames, 1068969780 bytes
+mpp  : encoded 63870 frames, 1069399730 bytes
+mpp  : encoded 63900 frames, 1069905638 bytes
+detect: 21360 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 63930 frames, 1070424227 bytes
+mpp  : encoded 63960 frames, 1070937403 bytes
+mpp  : encoded 63990 frames, 1071438045 bytes
+detect: 21390 frames, boxes=0, infer=37.4 ms
+mpp  : encoded 64020 frames, 1071925274 bytes
+mpp  : encoded 64050 frames, 1072429923 bytes
+mpp  : encoded 64080 frames, 1072904304 bytes
+detect: 21420 frames, boxes=0, infer=37.6 ms
+mpp  : encoded 64110 frames, 1073450161 bytes
+mpp  : encoded 64140 frames, 1073930186 bytes
+mpp  : encoded 64170 frames, 1074339796 bytes
+detect: 21450 frames, boxes=0, infer=39.1 ms
+mpp  : encoded 64200 frames, 1074894257 bytes
+mpp  : encoded 64230 frames, 1075414473 bytes
+mpp  : encoded 64260 frames, 1075908673 bytes
+detect: 21480 frames, boxes=0, infer=39.7 ms
+mpp  : encoded 64290 frames, 1076439744 bytes
+mpp  : encoded 64320 frames, 1077075542 bytes
+mpp  : encoded 64350 frames, 1077495682 bytes
+detect: 21510 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 64380 frames, 1077954967 bytes
+mpp  : encoded 64410 frames, 1078467877 bytes
+mpp  : encoded 64440 frames, 1078995592 bytes
+detect: 21540 frames, boxes=0, infer=37.3 ms
+mpp  : encoded 64470 frames, 1079503351 bytes
+mpp  : encoded 64500 frames, 1080014034 bytes
+mpp  : encoded 64530 frames, 1080449401 bytes
+detect: 21570 frames, boxes=0, infer=38.7 ms
+mpp  : encoded 64560 frames, 1080910908 bytes
+mpp  : encoded 64590 frames, 1081437954 bytes
+mpp  : encoded 64620 frames, 1081923841 bytes
+detect: 21600 frames, boxes=0, infer=39.8 ms
+mpp  : encoded 64650 frames, 1082443329 bytes
+mpp  : encoded 64680 frames, 1083012440 bytes
+mpp  : encoded 64710 frames, 1083478355 bytes
+detect: 21630 frames, boxes=0, infer=39.0 ms
+mpp  : encoded 64740 frames, 1083961589 bytes
+mpp  : encoded 64770 frames, 1084365697 bytes
+mpp  : encoded 64800 frames, 1084931030 bytes
+detect: 21660 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 64830 frames, 1085431891 bytes
+mpp  : encoded 64860 frames, 1085960273 bytes
+mpp  : encoded 64890 frames, 1086429491 bytes
+detect: 21690 frames, boxes=0, infer=37.7 ms
+mpp  : encoded 64920 frames, 1086909074 bytes
+mpp  : encoded 64950 frames, 1087431030 bytes
+mpp  : encoded 64980 frames, 1087964391 bytes
+detect: 21720 frames, boxes=0, infer=38.2 ms
+mpp  : encoded 65010 frames, 1088473547 bytes
+mpp  : encoded 65040 frames, 1088986291 bytes
+mpp  : encoded 65070 frames, 1089531991 bytes
+detect: 21750 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 65100 frames, 1090084299 bytes
+mpp  : encoded 65130 frames, 1090457761 bytes
+mpp  : encoded 65160 frames, 1090956187 bytes
+detect: 21780 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 65190 frames, 1091554797 bytes
+mpp  : encoded 65220 frames, 1092038408 bytes
+mpp  : encoded 65250 frames, 1092509422 bytes
+detect: 21810 frames, boxes=2, infer=39.4 ms
+mpp  : encoded 65280 frames, 1093006332 bytes
+mpp  : encoded 65310 frames, 1093544561 bytes
+mpp  : encoded 65340 frames, 1094027447 bytes
+detect: 21840 frames, boxes=3, infer=36.7 ms
+mpp  : encoded 65370 frames, 1094586029 bytes
+mpp  : encoded 65400 frames, 1095116125 bytes
+mpp  : encoded 65430 frames, 1095561185 bytes
+detect: 21870 frames, boxes=2, infer=41.8 ms
+mpp  : encoded 65460 frames, 1096068010 bytes
+mpp  : encoded 65490 frames, 1096551254 bytes
+mpp  : encoded 65520 frames, 1097037253 bytes
+detect: 21900 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 65550 frames, 1097615542 bytes
+mpp  : encoded 65580 frames, 1098069487 bytes
+mpp  : encoded 65610 frames, 1098595921 bytes
+detect: 21930 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 65640 frames, 1099055173 bytes
+mpp  : encoded 65670 frames, 1099560307 bytes
+mpp  : encoded 65700 frames, 1100067702 bytes
+detect: 21960 frames, boxes=0, infer=38.6 ms
+mpp  : encoded 65730 frames, 1100573098 bytes
+mpp  : encoded 65760 frames, 1101102446 bytes
+detect: 21990 frames, boxes=1, infer=37.6 ms
+mpp  : encoded 65790 frames, 1101611494 bytes
+mpp  : encoded 65820 frames, 1102090788 bytes
+mpp  : encoded 65850 frames, 1102612872 bytes
+detect: 22020 frames, boxes=1, infer=38.2 ms
+mpp  : encoded 65880 frames, 1103124224 bytes
+mpp  : encoded 65910 frames, 1103598961 bytes
+mpp  : encoded 65940 frames, 1104242864 bytes
+detect: 22050 frames, boxes=2, infer=38.5 ms
+mpp  : encoded 65970 frames, 1104602153 bytes
+mpp  : encoded 66000 frames, 1105133988 bytes
+mpp  : encoded 66030 frames, 1105609014 bytes
+detect: 22080 frames, boxes=2, infer=40.2 ms
+mpp  : encoded 66060 frames, 1106118979 bytes
+mpp  : encoded 66090 frames, 1106583990 bytes
+mpp  : encoded 66120 frames, 1107089295 bytes
+detect: 22110 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 66150 frames, 1107587142 bytes
+mpp  : encoded 66180 frames, 1108108147 bytes
+mpp  : encoded 66210 frames, 1108638508 bytes
+detect: 22140 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 66240 frames, 1109126541 bytes
+mpp  : encoded 66270 frames, 1109637007 bytes
+mpp  : encoded 66300 frames, 1110096927 bytes
+detect: 22170 frames, boxes=2, infer=38.1 ms
+mpp  : encoded 66330 frames, 1110607370 bytes
+mpp  : encoded 66360 frames, 1111144248 bytes
+mpp  : encoded 66390 frames, 1111653742 bytes
+detect: 22200 frames, boxes=0, infer=39.6 ms
+mpp  : encoded 66420 frames, 1112184026 bytes
+mpp  : encoded 66450 frames, 1112613368 bytes
+mpp  : encoded 66480 frames, 1113130614 bytes
+detect: 22230 frames, boxes=0, infer=38.1 ms
+mpp  : encoded 66510 frames, 1113674466 bytes
+mpp  : encoded 66540 frames, 1114206180 bytes
+mpp  : encoded 66570 frames, 1114789288 bytes
+detect: 22260 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 66600 frames, 1115122325 bytes
+mpp  : encoded 66630 frames, 1115674690 bytes
+mpp  : encoded 66660 frames, 1116183057 bytes
+detect: 22290 frames, boxes=1, infer=38.1 ms
+mpp  : encoded 66690 frames, 1116670696 bytes
+mpp  : encoded 66720 frames, 1117258353 bytes
+mpp  : encoded 66750 frames, 1117718100 bytes
+detect: 22320 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 66780 frames, 1118207237 bytes
+mpp  : encoded 66810 frames, 1118713108 bytes
+mpp  : encoded 66840 frames, 1119197416 bytes
+detect: 22350 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 66870 frames, 1119671530 bytes
+mpp  : encoded 66900 frames, 1120201797 bytes
+mpp  : encoded 66930 frames, 1120745491 bytes
+detect: 22380 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 66960 frames, 1121164724 bytes
+mpp  : encoded 66990 frames, 1121667929 bytes
+mpp  : encoded 67020 frames, 1122196239 bytes
+detect: 22410 frames, boxes=2, infer=38.0 ms
+mpp  : encoded 67050 frames, 1122700903 bytes
+mpp  : encoded 67080 frames, 1123234513 bytes
+mpp  : encoded 67110 frames, 1123763954 bytes
+detect: 22440 frames, boxes=2, infer=38.6 ms
+mpp  : encoded 67140 frames, 1124308262 bytes
+mpp  : encoded 67170 frames, 1124767666 bytes
+mpp  : encoded 67200 frames, 1125279135 bytes
+detect: 22470 frames, boxes=1, infer=38.3 ms
+mpp  : encoded 67230 frames, 1125737288 bytes
+mpp  : encoded 67260 frames, 1126308225 bytes
+mpp  : encoded 67290 frames, 1126813590 bytes
+detect: 22500 frames, boxes=1, infer=37.4 ms
+mpp  : encoded 67320 frames, 1127232628 bytes
+mpp  : encoded 67350 frames, 1127759599 bytes
+mpp  : encoded 67380 frames, 1128276754 bytes
+detect: 22530 frames, boxes=2, infer=37.1 ms
+mpp  : encoded 67410 frames, 1128748185 bytes
+mpp  : encoded 67440 frames, 1129234100 bytes
+mpp  : encoded 67470 frames, 1129740994 bytes
+detect: 22560 frames, boxes=4, infer=38.5 ms
+mpp  : encoded 67500 frames, 1130252415 bytes
+mpp  : encoded 67530 frames, 1130720665 bytes
+mpp  : encoded 67560 frames, 1131253825 bytes
+detect: 22590 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 67590 frames, 1131765798 bytes
+mpp  : encoded 67620 frames, 1132292458 bytes
+mpp  : encoded 67650 frames, 1132851424 bytes
+detect: 22620 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 67680 frames, 1133340722 bytes
+mpp  : encoded 67710 frames, 1133781310 bytes
+mpp  : encoded 67740 frames, 1134319854 bytes
+detect: 22650 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 67770 frames, 1134819082 bytes
+mpp  : encoded 67800 frames, 1135240267 bytes
+mpp  : encoded 67830 frames, 1135738729 bytes
+detect: 22680 frames, boxes=2, infer=36.3 ms
+mpp  : encoded 67860 frames, 1136263544 bytes
+mpp  : encoded 67890 frames, 1136870583 bytes
+mpp  : encoded 67920 frames, 1137190252 bytes
+detect: 22710 frames, boxes=2, infer=39.3 ms
+mpp  : encoded 67950 frames, 1137817590 bytes
+mpp  : encoded 67980 frames, 1138267025 bytes
+mpp  : encoded 68010 frames, 1138739001 bytes
+detect: 22740 frames, boxes=2, infer=37.5 ms
+mpp  : encoded 68040 frames, 1139214670 bytes
+mpp  : encoded 68070 frames, 1139732269 bytes
+mpp  : encoded 68100 frames, 1140267183 bytes
+detect: 22770 frames, boxes=3, infer=37.3 ms
+mpp  : encoded 68130 frames, 1140833109 bytes
+mpp  : encoded 68160 frames, 1141241348 bytes
+mpp  : encoded 68190 frames, 1141713452 bytes
+detect: 22800 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 68220 frames, 1142254857 bytes
+mpp  : encoded 68250 frames, 1142774453 bytes
+mpp  : encoded 68280 frames, 1143321766 bytes
+detect: 22830 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 68310 frames, 1143758367 bytes
+mpp  : encoded 68340 frames, 1144306156 bytes
+mpp  : encoded 68370 frames, 1144786978 bytes
+detect: 22860 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 68400 frames, 1145265775 bytes
+mpp  : encoded 68430 frames, 1145828218 bytes
+mpp  : encoded 68460 frames, 1146285572 bytes
+detect: 22890 frames, boxes=1, infer=38.6 ms
+mpp  : encoded 68490 frames, 1146771768 bytes
+mpp  : encoded 68520 frames, 1147318693 bytes
+mpp  : encoded 68550 frames, 1147786243 bytes
+detect: 22920 frames, boxes=2, infer=38.3 ms
+mpp  : encoded 68580 frames, 1148282366 bytes
+mpp  : encoded 68610 frames, 1148802791 bytes
+mpp  : encoded 68640 frames, 1149309934 bytes
+detect: 22950 frames, boxes=2, infer=37.9 ms
+mpp  : encoded 68670 frames, 1149812896 bytes
+mpp  : encoded 68700 frames, 1150342516 bytes
+mpp  : encoded 68730 frames, 1150833206 bytes
+detect: 22980 frames, boxes=2, infer=37.7 ms
+mpp  : encoded 68760 frames, 1151340519 bytes
+mpp  : encoded 68790 frames, 1151830538 bytes
+mpp  : encoded 68820 frames, 1152422111 bytes
+detect: 23010 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 68850 frames, 1152895589 bytes
+mpp  : encoded 68880 frames, 1153388235 bytes
+mpp  : encoded 68910 frames, 1153838436 bytes
+detect: 23040 frames, boxes=3, infer=38.4 ms
+mpp  : encoded 68940 frames, 1154463597 bytes
+mpp  : encoded 68970 frames, 1154835924 bytes
+mpp  : encoded 69000 frames, 1155338980 bytes
+detect: 23070 frames, boxes=3, infer=39.4 ms
+mpp  : encoded 69030 frames, 1155864065 bytes
+mpp  : encoded 69060 frames, 1156370668 bytes
+mpp  : encoded 69090 frames, 1156894302 bytes
+detect: 23100 frames, boxes=3, infer=37.3 ms
+mpp  : encoded 69120 frames, 1157388326 bytes
+mpp  : encoded 69150 frames, 1157941903 bytes
+mpp  : encoded 69180 frames, 1158385012 bytes
+detect: 23130 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 69210 frames, 1158902021 bytes
+mpp  : encoded 69240 frames, 1159415497 bytes
+mpp  : encoded 69270 frames, 1159898714 bytes
+detect: 23160 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 69300 frames, 1160390238 bytes
+mpp  : encoded 69330 frames, 1160886030 bytes
+mpp  : encoded 69360 frames, 1161416043 bytes
+detect: 23190 frames, boxes=3, infer=39.0 ms
+mpp  : encoded 69390 frames, 1161903449 bytes
+mpp  : encoded 69420 frames, 1162399910 bytes
+mpp  : encoded 69450 frames, 1162877736 bytes
+detect: 23220 frames, boxes=1, infer=37.8 ms
+mpp  : encoded 69480 frames, 1163407367 bytes
+mpp  : encoded 69510 frames, 1163894078 bytes
+mpp  : encoded 69540 frames, 1164424227 bytes
+detect: 23250 frames, boxes=1, infer=36.7 ms
+mpp  : encoded 69570 frames, 1164869176 bytes
+mpp  : encoded 69600 frames, 1165387705 bytes
+mpp  : encoded 69630 frames, 1165947576 bytes
+detect: 23280 frames, boxes=2, infer=38.5 ms
+mpp  : encoded 69660 frames, 1166399634 bytes
+mpp  : encoded 69690 frames, 1166836096 bytes
+mpp  : encoded 69720 frames, 1167369321 bytes
+detect: 23310 frames, boxes=2, infer=39.4 ms
+mpp  : encoded 69750 frames, 1167907412 bytes
+mpp  : encoded 69780 frames, 1168459846 bytes
+mpp  : encoded 69810 frames, 1168879171 bytes
+detect: 23340 frames, boxes=3, infer=41.1 ms
+mpp  : encoded 69840 frames, 1169384205 bytes
+mpp  : encoded 69870 frames, 1169938271 bytes
+mpp  : encoded 69900 frames, 1170453182 bytes
+detect: 23370 frames, boxes=3, infer=37.7 ms
+mpp  : encoded 69930 frames, 1170934324 bytes
+mpp  : encoded 69960 frames, 1171374299 bytes
+mpp  : encoded 69990 frames, 1171938583 bytes
+detect: 23400 frames, boxes=1, infer=37.9 ms
+mpp  : encoded 70020 frames, 1172420377 bytes
+mpp  : encoded 70050 frames, 1172903070 bytes
+mpp  : encoded 70080 frames, 1173374894 bytes
+detect: 23430 frames, boxes=1, infer=39.4 ms
+mpp  : encoded 70110 frames, 1173961010 bytes
+mpp  : encoded 70140 frames, 1174415811 bytes
+mpp  : encoded 70170 frames, 1174908867 bytes
+detect: 23460 frames, boxes=1, infer=38.9 ms
+mpp  : encoded 70200 frames, 1175494170 bytes
+mpp  : encoded 70230 frames, 1175903009 bytes
+mpp  : encoded 70260 frames, 1176438432 bytes
+detect: 23490 frames, boxes=3, infer=37.6 ms
+mpp  : encoded 70290 frames, 1176957844 bytes
+mpp  : encoded 70320 frames, 1177473081 bytes
+mpp  : encoded 70350 frames, 1177976626 bytes
+detect: 23520 frames, boxes=3, infer=37.9 ms
+mpp  : encoded 70380 frames, 1178557432 bytes
+mpp  : encoded 70410 frames, 1178987570 bytes
+mpp  : encoded 70440 frames, 1179473935 bytes
+detect: 23550 frames, boxes=1, infer=38.8 ms
+mpp  : encoded 70470 frames, 1179990050 bytes
+mpp  : encoded 70500 frames, 1180492542 bytes
+mpp  : encoded 70530 frames, 1180986071 bytes
+detect: 23580 frames, boxes=3, infer=39.3 ms
+mpp  : encoded 70560 frames, 1181488575 bytes
+mpp  : encoded 70590 frames, 1181971866 bytes
+mpp  : encoded 70620 frames, 1182481810 bytes
+detect: 23610 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 70650 frames, 1183062149 bytes
+mpp  : encoded 70680 frames, 1183495686 bytes
+mpp  : encoded 70710 frames, 1184032934 bytes
+detect: 23640 frames, boxes=1, infer=38.5 ms
+mpp  : encoded 70740 frames, 1184551356 bytes
+mpp  : encoded 70770 frames, 1185067573 bytes
+mpp  : encoded 70800 frames, 1185527454 bytes
+detect: 23670 frames, boxes=2, infer=36.8 ms
+mpp  : encoded 70830 frames, 1186018842 bytes
+mpp  : encoded 70860 frames, 1186522177 bytes
+mpp  : encoded 70890 frames, 1187032367 bytes
+detect: 23700 frames, boxes=2, infer=39.1 ms
+mpp  : encoded 70920 frames, 1187558945 bytes
+mpp  : encoded 70950 frames, 1188033217 bytes
+mpp  : encoded 70980 frames, 1188530031 bytes
+detect: 23730 frames, boxes=3, infer=37.4 ms
+mpp  : encoded 71010 frames, 1189047238 bytes
+mpp  : encoded 71040 frames, 1189576372 bytes
+mpp  : encoded 71070 frames, 1190097916 bytes
+detect: 23760 frames, boxes=3, infer=38.1 ms
+mpp  : encoded 71100 frames, 1190580401 bytes
+mpp  : encoded 71130 frames, 1191100963 bytes
+mpp  : encoded 71160 frames, 1191640384 bytes
+detect: 23790 frames, boxes=3, infer=39.1 ms
+mpp  : encoded 71190 frames, 1192194909 bytes
+mpp  : encoded 71220 frames, 1192677002 bytes
+mpp  : encoded 71250 frames, 1193126738 bytes
+detect: 23820 frames, boxes=2, infer=36.7 ms
+mpp  : encoded 71280 frames, 1193605107 bytes
+mpp  : encoded 71310 frames, 1194096107 bytes
+mpp  : encoded 71340 frames, 1194593952 bytes
+detect: 23850 frames, boxes=2, infer=37.6 ms
+mpp  : encoded 71370 frames, 1195070222 bytes
+mpp  : encoded 71400 frames, 1195601296 bytes
+mpp  : encoded 71430 frames, 1196100932 bytes
+detect: 23880 frames, boxes=2, infer=38.2 ms
+mpp  : encoded 71460 frames, 1196642555 bytes
+mpp  : encoded 71490 frames, 1197093732 bytes
+mpp  : encoded 71520 frames, 1197632521 bytes
+detect: 23910 frames, boxes=2, infer=39.4 ms
+mpp  : encoded 71550 frames, 1198103606 bytes
+mpp  : encoded 71580 frames, 1198670813 bytes
+mpp  : encoded 71610 frames, 1199108928 bytes
+detect: 23940 frames, boxes=1, infer=38.0 ms
+mpp  : encoded 71640 frames, 1199611877 bytes
+mpp  : encoded 71670 frames, 1200150667 bytes
+mpp  : encoded 71700 frames, 1200618237 bytes
+detect: 23970 frames, boxes=2, infer=36.9 ms
+mpp  : encoded 71730 frames, 1201106178 bytes
+mpp  : encoded 71760 frames, 1201629071 bytes
+mpp  : encoded 71790 frames, 1202146142 bytes
+stop capture ok
+mpp  : done, 71794 frames, 1202280778 bytes
+stop capture ok
+stream: stopped
+done
