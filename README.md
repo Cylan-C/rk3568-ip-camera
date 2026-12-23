@@ -29,8 +29,8 @@
 
 两段 720×1280 手机录屏（约 45 秒）：
 
-- [AI 关闭演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_off.mp4)
-- [AI 开启演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_on.mp4)
+- [AI 关闭演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_off.gif)
+- [AI 开启演示](https://github.com/Cylan-C/rk3568-ip-camera/releases/download/v2.0-yolo/demo_ai_on.gif)
 
 > 视频作为 GitHub Release 附件保存，避免把大文件塞进 Git 仓库。
 
